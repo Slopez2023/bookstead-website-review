@@ -1,0 +1,182 @@
+[
+ {
+  "path": "/",
+  "rawTitle": "Bookstead",
+  "renderedTitle": "Bookstead: your agency, running",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1198
+ },
+ {
+  "path": "/office/",
+  "rawTitle": "Try the office \u00b7 Bookstead",
+  "renderedTitle": "Try the office \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1216
+ },
+ {
+  "path": "/templates/",
+  "rawTitle": "Templates \u00b7 Bookstead",
+  "renderedTitle": "Templates \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1211
+ },
+ {
+  "path": "/security/",
+  "rawTitle": "Security \u00b7 Bookstead",
+  "renderedTitle": "Security \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1210
+ },
+ {
+  "path": "/founders/",
+  "rawTitle": "Founding agents \u00b7 Bookstead",
+  "renderedTitle": "Founding agents \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1217
+ },
+ {
+  "path": "/whats-new/",
+  "rawTitle": "What's new \u00b7 Bookstead",
+  "renderedTitle": "What's new \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1212
+ },
+ {
+  "path": "/waitlist/",
+  "rawTitle": "Waiting list \u00b7 Bookstead",
+  "renderedTitle": "Launch planned for January 2027 \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1214
+ },
+ {
+  "path": "/demo/professional/",
+  "rawTitle": "Daniel Rivera, insurance agent (Professional demo)",
+  "renderedTitle": "Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 841
+ },
+ {
+  "path": "/waitlist/privacy/",
+  "rawTitle": "How we use your email \u00b7 Bookstead",
+  "renderedTitle": "How we use your email \u00b7 Bookstead",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1223
+ },
+ {
+  "path": "/demo/essential/",
+  "rawTitle": "Daniel Rivera, insurance agent (Essential demo)",
+  "renderedTitle": "Daniel Rivera \u00b7 Essential demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 838
+ },
+ {
+  "path": "/demo/card/",
+  "rawTitle": "Daniel Rivera, insurance agent (Card demo)",
+  "renderedTitle": "Daniel Rivera \u00b7 Starter demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 833
+ },
+ {
+  "path": "/demo/professional/guides/",
+  "rawTitle": "Client guides \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "Guides \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 841
+ },
+ {
+  "path": "/demo/professional/calculator/",
+  "rawTitle": "Life insurance needs calculator \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "Calculator \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 859
+ },
+ {
+  "path": "/demo/professional/appointment/",
+  "rawTitle": "Your appointment \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "Appointment \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 844
+ },
+ {
+  "path": "/demo/professional/life/",
+  "rawTitle": "Life insurance \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "Life insurance \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 842
+ },
+ {
+  "path": "/demo/professional/aca/",
+  "rawTitle": "ACA Marketplace \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "ACA Marketplace plans \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 843
+ },
+ {
+  "path": "/legal/privacy/",
+  "rawTitle": "Privacy notice (example)",
+  "renderedTitle": "Privacy notice (example)",
+  "rawDescLen": 103,
+  "rawDesc": "Bookstead: a page and office service for independent insuran",
+  "og": 0,
+  "bytes": 1213
+ },
+ {
+  "path": "/demo/professional/life/term-vs-permanent/",
+  "rawTitle": "Term vs permanent life \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "Term vs permanent life insurance \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 850
+ },
+ {
+  "path": "/demo/professional/aca/subsidies-and-dates/",
+  "rawTitle": "ACA subsidies and dates \u00b7 Daniel Rivera (Professional demo)",
+  "renderedTitle": "ACA subsidies and dates \u00b7 Daniel Rivera \u00b7 Professional demo",
+  "rawDescLen": 85,
+  "rawDesc": "Demonstration page with a fictional agent. It doesn't sell i",
+  "og": 0,
+  "bytes": 851
+ },
+ {
+  "path": "/security/?lang=es (raw)",
+  "rawTitle": "Security \u00b7 Bookstead",
+  "renderedTitle": "Seguridad \u00b7 Bookstead",
+  "rawDescLen": 0,
+  "rawDesc": null,
+  "og": 0,
+  "bytes": 1209
+ }
+]

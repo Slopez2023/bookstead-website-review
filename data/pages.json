@@ -1,0 +1,6334 @@
+{
+ "/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 14843,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 30,
+    "smallTargets": 6,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "radio 16x16",
+     "radio 16x16",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20"
+    ],
+    "fontUnder12": 11,
+    "font12to13": 56
+   },
+   "tablet": {
+    "scrollHeight": 11300,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 31,
+    "smallTargets": 7,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "radio 16x16",
+     "radio 16x16",
+     "What you pay your agency: use  378x16",
+     "info@mybookstead.com 157x16"
+    ],
+    "fontUnder12": 1,
+    "font12to13": 66
+   },
+   "desktop": {
+    "scrollHeight": 8865,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 35,
+    "smallTargets": 7,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "radio 16x16",
+     "radio 16x16",
+     "What you pay your agency: use  378x16",
+     "info@mybookstead.com 157x16"
+    ],
+    "fontUnder12": 1,
+    "font12to13": 66
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Bookstead: your agency, running",
+   "titleLen": 31,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#0B1A33",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Your web page and your insurance office, connected.",
+   "h2: What every plan includes: your office",
+   "h3: My day",
+   "h3: Clients",
+   "h3: Sales",
+   "h3: Policies",
+   "h3: Commissions",
+   "h3: Messages and permissions",
+   "h3: My qualifications",
+   "h3: Numbers and security",
+   "h2: Your page and your office, connected",
+   "h2: How a contact travels",
+   "h3: 1. Your page's form",
+   "h3: 2. Consent per channel",
+   "h3: 3. Your isolated office",
+   "h3: 4. Your follow-up",
+   "h2: What you pay for separately today, already in your office",
+   "h2: Choose how much your page works for you",
+   "h3: Already have your page? Connect",
+   "h4: ",
+   "h4: ",
+   "h3: Professional, coming later",
+   "h2: Extras",
+   "h3: Your own domain",
+   "h2: What Bookstead doesn't do, and how it still helps",
+   "h3: It doesn't sell leads",
+   "h3: It is not a dialer",
+   "h3: It doesn't send mass texts or emails",
+   "h3: It is not a quoting tool or a carrier e-application",
+   "h3: It doesn't include E&O insurance",
+   "h3: It takes no percentage of your commissions and charges nothing per pol",
+   "h2: Do the math with your own numbers",
+   "h2: Launch planned for January 2027"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 13,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See the plans",
+    "href": "#plans",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What you pay your agency: use the commission calculator",
+    "href": "/#numbers",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See the demo of the Professional plan",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Or do the math with your own numbers",
+    "href": "#numbers",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [
+   {
+    "id": "pay-page",
+    "name": null,
+    "type": "text",
+    "label": "Your page ($ per month)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "pay-page-d",
+    "visible": true
+   },
+   {
+    "id": "pay-form",
+    "name": null,
+    "type": "text",
+    "label": "Form with permissions ($ per month)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "pay-form-d",
+    "visible": true
+   },
+   {
+    "id": "pay-crm",
+    "name": null,
+    "type": "text",
+    "label": "CRM: contacts and follow-up ($ per month)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "pay-crm-d",
+    "visible": true
+   },
+   {
+    "id": "pay-appts",
+    "name": null,
+    "type": "text",
+    "label": "Appointment requests that land in your office ($ per month)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "pay-appts-d",
+    "visible": true
+   },
+   {
+    "id": "pay-policies",
+    "name": null,
+    "type": "text",
+    "label": "Record and status of your policies ($ per month)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "pay-policies-d",
+    "visible": true
+   },
+   {
+    "id": null,
+    "name": "pay-plan",
+    "type": "radio",
+    "label": "Starter",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": null,
+    "name": "pay-plan",
+    "type": "radio",
+    "label": "Essential",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-premium",
+    "name": null,
+    "type": "text",
+    "label": "Annual premium of a policy ($)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-agency",
+    "name": null,
+    "type": "text",
+    "label": "Your commission level with your agency (% of premium)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-own",
+    "name": null,
+    "type": "text",
+    "label": "Your commission level with your own contracts (% of premium)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "calc-own-help",
+    "visible": true
+   },
+   {
+    "id": "calc-policies",
+    "name": null,
+    "type": "text",
+    "label": "Policies sold per month",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-price",
+    "name": null,
+    "type": "text",
+    "label": "What you pay per month for your office ($)",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": "decimal",
+    "maxlength": null,
+    "describedby": "calc-price-help",
+    "visible": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/shots/office-inbox-en.webp",
+    "alt": "Demo office, fictional data: My day",
+    "w": 605,
+    "h": 472,
+    "lazy": "lazy",
+    "width": "605",
+    "height": "472"
+   },
+   {
+    "src": "/shots/office-pipeline-en.webp",
+    "alt": "Demo office, fictional data: Sales",
+    "w": 605,
+    "h": 385,
+    "lazy": "lazy",
+    "width": "605",
+    "height": "385"
+   },
+   {
+    "src": "/shots/office-stats-en.webp",
+    "alt": "Demo office, fictional data: Numbers and security",
+    "w": 605,
+    "h": 385,
+    "lazy": "lazy",
+    "width": "605",
+    "height": "385"
+   }
+  ],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 89
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 51
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 64
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 79
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 47
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 32,
+    "durationMs": 109
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.2,
+    "durationMs": 89
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 92
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 95
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 73
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 68
+   },
+   {
+    "name": "/media/hero-poster.webp",
+    "type": "video",
+    "transferKB": 36.5,
+    "durationMs": 38
+   },
+   {
+    "name": "/media/hero.webm",
+    "type": "video",
+    "transferKB": 1273.6,
+    "durationMs": 262
+   },
+   {
+    "name": "/shots/office-pipeline-en.webp",
+    "type": "img",
+    "transferKB": 8.5,
+    "durationMs": 129
+   },
+   {
+    "name": "/shots/office-stats-en.webp",
+    "type": "img",
+    "transferKB": 6.8,
+    "durationMs": 130
+   },
+   {
+    "name": "/shots/office-inbox-en.webp",
+    "type": "img",
+    "transferKB": 12.3,
+    "durationMs": 132
+   }
+  ],
+  "nav": {
+   "ttfbMs": 164,
+   "dclMs": 308,
+   "loadMs": 308,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "Pause background video",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/office/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 7356,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 153,
+    "interactive": 32,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 1,
+    "font12to13": 43
+   },
+   "tablet": {
+    "scrollHeight": 5803,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 117,
+    "interactive": 33,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 1,
+    "font12to13": 43
+   },
+   "desktop": {
+    "scrollHeight": 4393,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 117,
+    "interactive": 37,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 1,
+    "font12to13": 43
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Try the office · Bookstead",
+   "titleLen": 26,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Try the office. click anything",
+   "h2: The tour",
+   "h3: Your office, working",
+   "h2: See what fits your current setup",
+   "h3: Building your own base while in transition",
+   "h4: HOW BOOKSTEAD BRINGS ORDER",
+   "h2: Build your own book of business, at your own pace",
+   "h3: 100 % of your commission",
+   "h3: At your own pace",
+   "h3: Your book stays yours",
+   "h2: Works with your accounts",
+   "h2: What your office can do",
+   "h3: A list for today",
+   "h3: One history per person",
+   "h3: A pipeline for each line in your plan",
+   "h3: Your page's form lands here",
+   "h3: Policies and renewals",
+   "h3: Commissions on record",
+   "h3: Duplicates merged with care",
+   "h3: Do-not-contact always respected",
+   "h3: Service after the sale",
+   "h3: Numbers with their formula",
+   "h3: Your data leaves with you",
+   "h2: For your agency, later"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 2,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 7,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Open Essential page demo",
+    "href": "/demo/essential/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Try the demo office above",
+    "href": "#tour-title",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [
+   {
+    "src": "/shots/office-pipeline-en.webp",
+    "alt": "Demo office pipeline view organizing client stages by line",
+    "w": 605,
+    "h": 385,
+    "lazy": "lazy",
+    "width": "640",
+    "height": "480"
+   }
+  ],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 196
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 133
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 164
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 196
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 131
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 32,
+    "durationMs": 121
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 138
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 145
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 55
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 88
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 147
+   },
+   {
+    "name": "/shots/office-pipeline-en.webp",
+    "type": "img",
+    "transferKB": 8.5,
+    "durationMs": 79
+   }
+  ],
+  "nav": {
+   "ttfbMs": 117,
+   "dclMs": 332,
+   "loadMs": 332,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "02Your office",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/templates/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 5090,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 17,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 8
+   },
+   "tablet": {
+    "scrollHeight": 4821,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 18,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 8
+   },
+   "desktop": {
+    "scrollHeight": 3353,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 22,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 8
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Templates · Bookstead",
+   "titleLen": 21,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Two templates, two jobs",
+   "h2: Starter",
+   "h3: ",
+   "h3: ",
+   "h2: Essential",
+   "h3: ",
+   "h3: ",
+   "h2: Professional, coming later",
+   "h2: On every package",
+   "h2: Extras, each with its own price",
+   "h2: Side by side",
+   "h2: What live agent pages usually miss, and these don't"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 11,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "",
+    "href": "/demo/card/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See live demo : Starter",
+    "href": "/demo/card/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "",
+    "href": "/demo/essential/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See live demo : Essential",
+    "href": "/demo/essential/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See the demo of the Professional plan",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [
+   {
+    "src": "/shots/card.webp",
+    "alt": "Screenshot of the Starter template demo",
+    "w": 640,
+    "h": 800,
+    "lazy": "eager",
+    "width": "640",
+    "height": "800"
+   },
+   {
+    "src": "/shots/essential.webp",
+    "alt": "Screenshot of the Essential template demo",
+    "w": 640,
+    "h": 800,
+    "lazy": "lazy",
+    "width": "640",
+    "height": "800"
+   },
+   {
+    "src": "/shots/professional.webp",
+    "alt": "",
+    "w": 640,
+    "h": 800,
+    "lazy": "lazy",
+    "width": "640",
+    "height": "800"
+   }
+  ],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 186
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 186
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 142
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 185
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 188
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 31.9,
+    "durationMs": 130
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 134
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 134
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 97
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 134
+   },
+   {
+    "name": "/shots/card.webp",
+    "type": "img",
+    "transferKB": 32.8,
+    "durationMs": 75
+   },
+   {
+    "name": "/shots/professional.webp",
+    "type": "img",
+    "transferKB": 42.9,
+    "durationMs": 78
+   },
+   {
+    "name": "/shots/essential.webp",
+    "type": "img",
+    "transferKB": 39,
+    "durationMs": 98
+   }
+  ],
+  "nav": {
+   "ttfbMs": 171,
+   "dclMs": 413,
+   "loadMs": 415,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "A",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/security/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 8357,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 9,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 65
+   },
+   "tablet": {
+    "scrollHeight": 6240,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 10,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 24
+   },
+   "desktop": {
+    "scrollHeight": 5420,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 14,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 24
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Security · Bookstead",
+   "titleLen": 20,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#0B1A33",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Security you can read.",
+   "h2: Controls",
+   "h2: What we never see",
+   "h2: Who is responsible for what",
+   "h2: Layers, from the outside in",
+   "h2: What is yours from day one",
+   "h3: Your clients",
+   "h3: Leave when you want",
+   "h3: Reach people your way",
+   "h3: A page connected to your office",
+   "h3: Your name, your address",
+   "h2: What changes with your own office",
+   "h2: What you get, as a spec"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 9,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 148
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 122
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 101
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 136
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 149
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 31.9,
+    "durationMs": 80
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.2,
+    "durationMs": 89
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 70
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 109
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 80
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 109
+   }
+  ],
+  "nav": {
+   "ttfbMs": 159,
+   "dclMs": 377,
+   "loadMs": 378,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "I want to be among the first",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne",
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/founders/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 2432,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 9,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   },
+   "tablet": {
+    "scrollHeight": 1742,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 10,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   },
+   "desktop": {
+    "scrollHeight": 1353,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 14,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Founding agents · Bookstead",
+   "titleLen": 27,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Ten founding places",
+   "h2: What founders get",
+   "h2: What we ask",
+   "h2: How to apply",
+   "h2: The rules"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 2,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 139
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 139
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 61
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 93
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 138
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 31.9,
+    "durationMs": 115
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 80
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 79
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 86
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 55
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 86
+   }
+  ],
+  "nav": {
+   "ttfbMs": 254,
+   "dclMs": 420,
+   "loadMs": 421,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "I want to be among the first",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne",
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/whats-new/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 2266,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 9,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 9
+   },
+   "tablet": {
+    "scrollHeight": 1872,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 10,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 9
+   },
+   "desktop": {
+    "scrollHeight": 1720,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 14,
+    "smallTargets": 4,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 9
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "What's new · Bookstead",
+   "titleLen": 22,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: What's new",
+   "h2: Sales site redesign: live office and demo office",
+   "h2: Agent templates with a Personalize panel",
+   "h2: Security model written down",
+   "h2: New name: Bookstead",
+   "h2: Addresses decided",
+   "h2: Full review of the client and agent flows",
+   "h2: Office pilot with fictional data"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 2,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 190
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 112
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 149
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 176
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 135
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 31.9,
+    "durationMs": 108
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 80
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 108
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 91
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 92
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 61
+   }
+  ],
+  "nav": {
+   "ttfbMs": 165,
+   "dclMs": 398,
+   "loadMs": 399,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "I want to be among the first",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne",
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/waitlist/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 1477,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 14,
+    "smallTargets": 6,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "founding rules 96x16",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 1202,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 15,
+    "smallTargets": 6,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "founding rules 96x16",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 1001,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 19,
+    "smallTargets": 6,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "founding rules 96x16",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Launch planned for January 2027 · Bookstead",
+   "titleLen": 43,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#0B1A33",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Launch planned for January 2027"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 1,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "founding rules",
+    "href": "/founders/#founder-rules",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [
+   {
+    "id": "wl-email",
+    "name": null,
+    "type": "email",
+    "label": "Your email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": 254,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "wl-consent",
+    "name": null,
+    "type": "checkbox",
+    "label": "I agree that Bookstead may email me about its launch and the founding ",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": null,
+    "name": "hp_field_x7",
+    "type": "text",
+    "label": "Leave empty",
+    "required": false,
+    "autocomplete": "off",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 147
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 149
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 152
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 176
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 177
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 32.1,
+    "durationMs": 98
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.2,
+    "durationMs": 63
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 72
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 86
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 86
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 100
+   }
+  ],
+  "nav": {
+   "ttfbMs": 136,
+   "dclMs": 367,
+   "loadMs": 367,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "INPUT",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne",
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/demo/professional/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 7909,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 43,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 6773,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 45,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 6016,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 49,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Daniel Rivera · Professional demo",
+   "titleLen": 33,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: A plan for your family's coverage, step by step.",
+   "h2: How the advice works",
+   "h2: Advice by line",
+   "h2: Tools for your decision",
+   "h2: About me",
+   "h2: Guides for clients",
+   "h2: Book a time to talk",
+   "h2: Where and when",
+   "h3: Counties I serve",
+   "h3: Hours",
+   "h3: How we can meet",
+   "h2: Frequently asked questions",
+   "h3: Is there a cost to talk with you?",
+   "h3: Do you work for the government?",
+   "h3: Can we talk in Spanish?",
+   "h3: What should I have ready?",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 9,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Read the guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Life insurance calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Read the guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Life insurance Term and permanent coverage for the people wh",
+    "href": "/demo/professional/life/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "ACA Marketplace plans Individual and family health plans fro",
+    "href": "/demo/professional/aca/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "01 How much life insurance? An illustrative estimate in your",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "02 Guides library Short guides in English and Spanish.",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "03 Prepare your appointment What to bring, and a time to tal",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":rb:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":rb:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":rb:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 76
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.3,
+    "durationMs": 107
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 64
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 76
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 85
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 129
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 128
+   }
+  ],
+  "nav": {
+   "ttfbMs": 218,
+   "dclMs": 374,
+   "loadMs": 374,
+   "protocol": "h2",
+   "transferKB": 0.7
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Book a consultation",
+   "stopsWithoutVisibleFocus": []
+  }
+ },
+ "/waitlist/privacy/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 1440,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 105,
+    "interactive": 10,
+    "smallTargets": 5,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 202x21",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 1024,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 89,
+    "interactive": 11,
+    "smallTargets": 5,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 202x21",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 803,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 89,
+    "interactive": 15,
+    "smallTargets": 5,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "info@mybookstead.com 202x21",
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "How we use your email · Bookstead",
+   "titleLen": 33,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#0B1A33",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: How we use your email"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 1,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Bookstead",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Office",
+    "href": "/office/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Templates",
+    "href": "/templates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Security",
+    "href": "/security/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Founders",
+    "href": "/founders/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "What's new",
+    "href": "/whats-new/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "I want to be among the first",
+    "href": "/waitlist/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 133
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 79
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 74
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 84
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 134
+   },
+   {
+    "name": "/assets/SalesRouter-Bb6xGiGR.js",
+    "type": "script",
+    "transferKB": 32,
+    "durationMs": 172
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 151
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 145
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 150
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 146
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 151
+   }
+  ],
+  "nav": {
+   "ttfbMs": 129,
+   "dclMs": 326,
+   "loadMs": 326,
+   "protocol": "h2",
+   "transferKB": 0.9
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "info@mybookstead.com",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content  Launch planne",
+    "Skip to content  Launch planne"
+   ]
+  }
+ },
+ "/demo/essential/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 8161,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 133,
+    "interactive": 37,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 97x22"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 6449,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 109,
+    "interactive": 39,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 97x22"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 5905,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 109,
+    "interactive": 42,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 97x22"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Daniel Rivera · Essential demo",
+   "titleLen": 30,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Which coverage do you want to understand?",
+   "h2: Life insurance",
+   "h3: Types of life insurance",
+   "h2: ACA Marketplace plans",
+   "h3: How ACA plans work",
+   "h2: Key dates",
+   "h2: About me",
+   "h2: Book a time to talk",
+   "h2: Where and when",
+   "h3: Counties I serve",
+   "h3: Hours",
+   "h3: How we can meet",
+   "h2: Frequently asked questions",
+   "h3: Is there a cost to talk with you?",
+   "h3: Do you work for the government?",
+   "h3: Can we talk in Spanish?",
+   "h3: What should I have ready?",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 9,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/essential/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "#hero-q",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Key dates",
+    "href": "#dates",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "FAQ",
+    "href": "#faq",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Get a quote",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Life insurance How term, permanent and final expense differ",
+    "href": "#line-life",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "ACA Marketplace plans Marketplace plans, tax credits and the",
+    "href": "#line-aca",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "See the key dates of the year",
+    "href": "#dates",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":rb:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":rb:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":rb:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":rb:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 102
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 82
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 190
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 70
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 71
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 61
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 63
+   },
+   {
+    "name": "/assets/source-sans-3-latin-wght-normal-Bo_j9asI.woff2",
+    "type": "css",
+    "transferKB": 28.5,
+    "durationMs": 114
+   },
+   {
+    "name": "/assets/fraunces-latin-wght-normal-ukD16Tqj.woff2",
+    "type": "css",
+    "transferKB": 36.1,
+    "durationMs": 110
+   }
+  ],
+  "nav": {
+   "ttfbMs": 211,
+   "dclMs": 389,
+   "loadMs": 389,
+   "protocol": "h2",
+   "transferKB": 0.7
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 10,
+   "firstMain": "Life insurance How term, perma",
+   "stopsWithoutVisibleFocus": []
+  }
+ },
+ "/demo/card/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 5262,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 133,
+    "interactive": 30,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 116x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   },
+   "tablet": {
+    "scrollHeight": 3992,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 109,
+    "interactive": 32,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 116x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   },
+   "desktop": {
+    "scrollHeight": 3814,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 109,
+    "interactive": 34,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 116x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 2
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Daniel Rivera · Starter demo",
+   "titleLen": 28,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Daniel Rivera",
+   "h2: How I can help",
+   "h2: Save my contact",
+   "h3: Verify my license",
+   "h2: About me",
+   "h2: Where and when",
+   "h3: Counties I serve",
+   "h3: Hours",
+   "h3: How we can meet",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 6,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/card/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "#coverage",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Save contact",
+    "href": "#save",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Call",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify license on DFS (opens in a new tab)",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "Save contact",
+    "href": "blob:https://mybookstead.com/4cc6b725-49da-4e5d-afb4-9cd34945e9d1",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Call (407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "Prefer to write? Leave your details",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Save contact card (.vcf)",
+    "href": "blob:https://mybookstead.com/4ba27577-b35b-4d02-b324-ef2192d33b5b",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Call (407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "Open the Florida DFS search",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 68
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 88
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.3,
+    "durationMs": 159
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 162
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 116
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 117
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 116
+   },
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "css",
+    "transferKB": 26.5,
+    "durationMs": 64
+   },
+   {
+    "name": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+    "type": "css",
+    "transferKB": 24.5,
+    "durationMs": 67
+   }
+  ],
+  "nav": {
+   "ttfbMs": 199,
+   "dclMs": 339,
+   "loadMs": 340,
+   "protocol": "h2",
+   "transferKB": 0.7
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 9,
+   "firstMain": "Verify license on DFS (opens i",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo: fictiona"
+   ]
+  }
+ },
+ "/demo/professional/guides/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 2994,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 24,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 2616,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 25,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 2488,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 29,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Guides · Daniel Rivera · Professional demo",
+   "titleLen": 42,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Guides library",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 2,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 54
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 88
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 107
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 50
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 74
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 70
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 140
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 139
+   }
+  ],
+  "nav": {
+   "ttfbMs": 126,
+   "dclMs": 239,
+   "loadMs": 239,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "All",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo of the Pr"
+   ]
+  }
+ },
+ "/demo/professional/calculator/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 3807,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 29,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 3141,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 30,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 2752,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 34,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Calculator · Daniel Rivera · Professional demo",
+   "titleLen": 46,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: How much life insurance might you need?",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 2,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": "calc-income",
+    "name": null,
+    "type": "text",
+    "label": "Yearly income to replace",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-years",
+    "name": null,
+    "type": "text",
+    "label": "Years of support",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-mortgage",
+    "name": null,
+    "type": "text",
+    "label": "Mortgage balance",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-debts",
+    "name": null,
+    "type": "text",
+    "label": "Other debts",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-education",
+    "name": null,
+    "type": "text",
+    "label": "Education costs",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-final",
+    "name": null,
+    "type": "text",
+    "label": "Final expenses",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-savings",
+    "name": null,
+    "type": "text",
+    "label": "Savings and investments",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": "calc-existing",
+    "name": null,
+    "type": "text",
+    "label": "Life insurance you already have",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": "numeric",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 71
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 58
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 108
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 55
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 153
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 152
+   }
+  ],
+  "nav": {
+   "ttfbMs": 137,
+   "dclMs": 260,
+   "loadMs": 260,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "INPUT",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo of the Pr"
+   ]
+  }
+ },
+ "/demo/professional/appointment/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 4134,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 31,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 3659,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 33,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 3170,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 37,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Appointment · Daniel Rivera · Professional demo",
+   "titleLen": 47,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Prepare your appointment",
+   "h2: What to bring",
+   "h3: All",
+   "h3: Life insurance",
+   "h3: ACA Marketplace plans",
+   "h2: Book a time to talk",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 4,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a time to talk",
+    "href": "#booking",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 72
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 73
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 68
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 59
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 99
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 67
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 87
+   }
+  ],
+  "nav": {
+   "ttfbMs": 214,
+   "dclMs": 363,
+   "loadMs": 364,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Book a time to talk",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo of the Pr"
+   ]
+  }
+ },
+ "/demo/professional/life/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 4793,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 36,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 4079,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 38,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 3745,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 42,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Life insurance · Daniel Rivera · Professional demo",
+   "titleLen": 50,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Life insurance",
+   "h2: In this section",
+   "h2: Types of life insurance",
+   "h2: Good to know",
+   "h2: Book a time to talk",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 4,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Back to all coverage",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Get a quote",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Term vs permanent life",
+    "href": "/demo/professional/life/term-vs-permanent/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How much life insurance?",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides library",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Prepare your appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 83
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 84
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 120
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 145
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 156
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 157
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 125
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 188
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 122
+   }
+  ],
+  "nav": {
+   "ttfbMs": 213,
+   "dclMs": 354,
+   "loadMs": 354,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Back to all coverage",
+   "stopsWithoutVisibleFocus": []
+  }
+ },
+ "/demo/professional/aca/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 4847,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 36,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 4087,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 38,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 3729,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 42,
+    "smallTargets": 11,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "How much life insurance? 193x19",
+     "Guides library 105x19",
+     "Prepare your appointment 200x19",
+     "checkbox 20x20"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "ACA Marketplace plans · Daniel Rivera · Professional demo",
+   "titleLen": 57,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: ACA Marketplace plans",
+   "h2: In this section",
+   "h2: How ACA plans work",
+   "h2: Good to know",
+   "h2: Book a time to talk",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 1,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 4,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Back to all coverage",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Get a quote",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "ACA subsidies and dates",
+    "href": "/demo/professional/aca/subsidies-and-dates/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How much life insurance?",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides library",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Prepare your appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 71
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 107
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 217
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 97
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 75
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 80
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 85
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 71
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 80
+   }
+  ],
+  "nav": {
+   "ttfbMs": 267,
+   "dclMs": 444,
+   "loadMs": 444,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Back to all coverage",
+   "stopsWithoutVisibleFocus": []
+  }
+ },
+ "/legal/privacy/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 1042,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 0,
+    "interactive": 6,
+    "smallTargets": 3,
+    "smallTargetSamples": [
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 0
+   },
+   "tablet": {
+    "scrollHeight": 1024,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 0,
+    "interactive": 6,
+    "smallTargets": 3,
+    "smallTargetSamples": [
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 0
+   },
+   "desktop": {
+    "scrollHeight": 800,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 0,
+    "interactive": 6,
+    "smallTargets": 3,
+    "smallTargetSamples": [
+     "info@mybookstead.com 157x16",
+     "How we use your email 150x20",
+     "Who is responsible for what 182x16"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 0
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Privacy notice (example)",
+   "titleLen": 24,
+   "lang": "en",
+   "description": "Bookstead: a page and office service for independent insurance agents. Launch planned for January 2027.",
+   "descLen": 103,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Privacy notice (example)"
+  ],
+  "landmarks": {
+   "header": 0,
+   "nav": 0,
+   "main": 1,
+   "footer": 1,
+   "aside": 0,
+   "section": 0,
+   "skipLink": false,
+   "mainHasId": false
+  },
+  "links": [
+   {
+    "text": "Back",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "info@mybookstead.com",
+    "href": "mailto:info@mybookstead.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "How we use your email",
+    "href": "/waitlist/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Who is responsible for what",
+    "href": "/security/#responsibility",
+    "target": null,
+    "rel": null
+   }
+  ],
+  "forms": [],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+    "type": "link",
+    "transferKB": 26.5,
+    "durationMs": 53
+   },
+   {
+    "name": "/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2",
+    "type": "link",
+    "transferKB": 88.3,
+    "durationMs": 104
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 115
+   },
+   {
+    "name": "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "type": "link",
+    "transferKB": 39.8,
+    "durationMs": 115
+   },
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 120
+   },
+   {
+    "name": "/assets/LegalPage-BBV5YJ-J.js",
+    "type": "script",
+    "transferKB": 1.4,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 92
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 56
+   },
+   {
+    "name": "/assets/ui-BzSLES-_.js",
+    "type": "script",
+    "transferKB": 31.1,
+    "durationMs": 81
+   },
+   {
+    "name": "/assets/ui-DR0qJoA9.css",
+    "type": "link",
+    "transferKB": 1,
+    "durationMs": 99
+   }
+  ],
+  "nav": {
+   "ttfbMs": 202,
+   "dclMs": 393,
+   "loadMs": 393,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 0,
+   "firstMain": "Back",
+   "stopsWithoutVisibleFocus": [
+    "Demo · example text  Back EN E",
+    "Demo · example text  Back EN E",
+    "Demo · example text  Back EN E",
+    "Demo · example text  Back EN E",
+    "Demo · example text  Back EN E"
+   ]
+  }
+ },
+ "/demo/professional/life/term-vs-permanent/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 5166,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 23,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 4097,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 25,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 3594,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 29,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "Term vs permanent life insurance · Daniel Rivera · Professional demo",
+   "titleLen": 68,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: Term vs permanent life insurance",
+   "h2: Term life",
+   "h2: Permanent life",
+   "h2: Questions that help you choose",
+   "h2: Good to know",
+   "h2: Next step",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 2,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 4,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Back to Life insurance",
+    "href": "/demo/professional/life/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Get a quote",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Prepare my appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 72
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 131
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.2,
+    "durationMs": 108
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 127
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 66
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 128
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 86
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 171
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 169
+   }
+  ],
+  "nav": {
+   "ttfbMs": 215,
+   "dclMs": 403,
+   "loadMs": 405,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Back to Life insurance",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo of the Pr"
+   ]
+  }
+ },
+ "/demo/professional/aca/subsidies-and-dates/": {
+  "widths": {
+   "phone": {
+    "scrollHeight": 4888,
+    "scrollWidth": 390,
+    "stickyHeaderPx": 185,
+    "interactive": 23,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "tablet": {
+    "scrollHeight": 3810,
+    "scrollWidth": 768,
+    "stickyHeaderPx": 141,
+    "interactive": 25,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   },
+   "desktop": {
+    "scrollHeight": 3425,
+    "scrollWidth": 1280,
+    "stickyHeaderPx": 141,
+    "interactive": 29,
+    "smallTargets": 8,
+    "smallTargetSamples": [
+     "Skip to content 1x1",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "checkbox 20x20",
+     "(407) 555-0100 122x19"
+    ],
+    "fontUnder12": 0,
+    "font12to13": 1
+   }
+  },
+  "console": [],
+  "meta": {
+   "title": "ACA subsidies and dates · Daniel Rivera · Professional demo",
+   "titleLen": 59,
+   "lang": "en",
+   "description": "Demonstration page with a fictional agent. It doesn't sell insurance or collect data.",
+   "descLen": 85,
+   "robots": "noindex, nofollow",
+   "themeColor": "#FBFAF7",
+   "canonical": null,
+   "hreflang": [],
+   "og": [],
+   "twitter": 0,
+   "jsonld": 0,
+   "manifest": false
+  },
+  "headings": [
+   "h1: ACA subsidies and dates",
+   "h2: The premium tax credit",
+   "h2: Cost-sharing reductions",
+   "h2: The dates",
+   "h2: Good to know",
+   "h2: Next step",
+   "h2: Tell me what you need"
+  ],
+  "landmarks": {
+   "header": 2,
+   "nav": 1,
+   "main": 1,
+   "footer": 1,
+   "aside": 1,
+   "section": 4,
+   "skipLink": true,
+   "mainHasId": true
+  },
+  "links": [
+   {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "DR Daniel Rivera Licensed insurance agent in Florida",
+    "href": "/demo/professional/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Coverage",
+    "href": "/demo/professional/#lines",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Guides",
+    "href": "/demo/professional/guides/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Calculator",
+    "href": "/demo/professional/calculator/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Book a consultation",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Back to ACA Marketplace plans",
+    "href": "/demo/professional/aca/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Get a quote",
+    "href": "#contact",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Prepare my appointment",
+    "href": "/demo/professional/appointment/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Verify this license on the Florida DFS licensee search (open",
+    "href": "https://licenseesearch.fldfs.com/",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   },
+   {
+    "text": "(407) 555-0100",
+    "href": "tel:+14075550100",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "daniel.rivera@example.com",
+    "href": "mailto:daniel.rivera@example.com",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Privacy notice",
+    "href": "/legal/privacy/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "Page built with Bookstead (demo)",
+    "href": "/",
+    "target": null,
+    "rel": null
+   },
+   {
+    "text": "WhatsApp : Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+    "href": "https://wa.me/14075550100",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  ],
+  "forms": [
+   {
+    "id": ":r3:-name",
+    "name": "name",
+    "type": "text",
+    "label": "Full name (required)",
+    "required": false,
+    "autocomplete": "name",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-phone",
+    "name": "phone",
+    "type": "tel",
+    "label": "Phone",
+    "required": false,
+    "autocomplete": "tel",
+    "inputmode": "tel",
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-email",
+    "name": "email",
+    "type": "email",
+    "label": "Email",
+    "required": false,
+    "autocomplete": "email",
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-line",
+    "name": "line",
+    "type": "select-one",
+    "label": "What can I help you with? (required)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-message",
+    "name": "message",
+    "type": "textarea",
+    "label": "Anything else? (optional)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": ":r3:-message-hint",
+    "visible": true
+   },
+   {
+    "id": ":r3:-call",
+    "name": null,
+    "type": "checkbox",
+    "label": "Phone call",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-text",
+    "name": null,
+    "type": "checkbox",
+    "label": "Text message (message and data rates may apply; reply STOP to opt out)",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   },
+   {
+    "id": ":r3:-whatsapp",
+    "name": null,
+    "type": "checkbox",
+    "label": "WhatsApp",
+    "required": false,
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "describedby": null,
+    "visible": true
+   }
+  ],
+  "images": [],
+  "resources": [
+   {
+    "name": "/assets/main-Dz4uVQxH.js",
+    "type": "script",
+    "transferKB": 48,
+    "durationMs": 100
+   },
+   {
+    "name": "/assets/main-Cdi-efnp.css",
+    "type": "link",
+    "transferKB": 10.3,
+    "durationMs": 90
+   },
+   {
+    "name": "/assets/AgentSite-CnJoM2yp.js",
+    "type": "script",
+    "transferKB": 50.4,
+    "durationMs": 95
+   },
+   {
+    "name": "/assets/LangToggle-yg13AeW6.js",
+    "type": "script",
+    "transferKB": 28.3,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/LangToggle-DeIZFxph.css",
+    "type": "link",
+    "transferKB": 0.7,
+    "durationMs": 62
+   },
+   {
+    "name": "/assets/shield-check-DvVGzTUD.js",
+    "type": "script",
+    "transferKB": 1,
+    "durationMs": 63
+   },
+   {
+    "name": "/assets/AgentSite-BhClgW4E.css",
+    "type": "link",
+    "transferKB": 1.3,
+    "durationMs": 70
+   },
+   {
+    "name": "/assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2",
+    "type": "css",
+    "transferKB": 28.9,
+    "durationMs": 73
+   },
+   {
+    "name": "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+    "type": "css",
+    "transferKB": 50,
+    "durationMs": 79
+   }
+  ],
+  "nav": {
+   "ttfbMs": 134,
+   "dclMs": 294,
+   "loadMs": 294,
+   "protocol": "h2",
+   "transferKB": 0.8
+  },
+  "keyboard": {
+   "tabStopsBeforeMain": 11,
+   "firstMain": "Back to ACA Marketplace plans",
+   "stopsWithoutVisibleFocus": [
+    "Skip to content Demo of the Pr"
+   ]
+  }
+ }
+}

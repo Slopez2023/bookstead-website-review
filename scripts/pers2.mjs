@@ -1,0 +1,14 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({executablePath:'/path/to/chrome-headless-shell'});
+const page = await (await b.newContext({viewport:{width:1280,height:900}})).newPage();
+await page.goto('https://mybookstead.com/demo/essential/',{waitUntil:'networkidle'});
+await page.getByRole('button',{name:'Personalize'}).first().click(); await page.waitForTimeout(400);
+const vals = await page.evaluate(()=>['pz-palette','pz-font','pz-hero'].map(n=>[...document.querySelectorAll('input[name='+n+']')].map(i=>({v:i.value,id:i.id,label:(i.labels?.[0]?.innerText||i.closest('label')?.innerText||'').trim().replace(/\n/g,' ').slice(0,50)}))));
+console.log(JSON.stringify(vals));
+const share = async()=>page.evaluate(()=>[...document.querySelectorAll('input')].find(i=>/mybookstead.com/.test(i.value))?.value);
+console.log('share default:', await share());
+const radios = page.locator('input[name=pz-palette]'); await radios.nth(2).check({force:true}); await page.waitForTimeout(300);
+await page.locator('input[name=pz-font]').nth(1).check({force:true}); await page.locator('input[name=pz-hero]').nth(2).check({force:true}); await page.waitForTimeout(300);
+console.log('share after 3rd palette/2nd font/3rd hero:', await share(), '| page url:', page.url());
+await page.getByRole('button',{name:'Choose this look'}).click(); await page.waitForTimeout(400); console.log('after choose url:', page.url());
+await b.close();

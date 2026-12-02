@@ -1,0 +1,243 @@
+## HOME headers (GET /)
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:55 GMT
+content-type: text/html
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+etag: "42520e5c618b550f77a4659ee3fd2860"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4JXsOaVwS3FOPj3i37DHs9D7vlx9Rfg9V5RjEO9QbjVePPgcrLaMU0WtyJi81Hw4ETFeJ9KYrVwRLcbx3Xjf9%2B0YlvRTea907ZGMnUDSDemzOPYKoOWBsHfSvBaCVdOOEk8%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca50f98ba4d4-MIA
+alt-svc: h3=":443"; ma=86400
+
+
+## 404 headers
+HTTP/2 404 
+date: Wed, 02 Dec 2026 22:32:55 GMT
+content-type: text/html
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+etag: "ffacd70a8a9c9eeec668453bf233ded7"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dQFIgeR1RsG9olc9OVGMt%2BA25l%2BloVSwB626TGLZYvZKJ1mp%2BAJ14XNfZJ83%2FAEg58espEOSfsfCStxm5jQR5oU4WRVXqDo%2BKVQ5mnNyggXwjydYSPPT1RH20EBYEftJTmg%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca522b0430b8-ATL
+alt-svc: h3=":443"; ma=86400
+
+
+## CSS asset headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:55 GMT
+content-type: text/css
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FcO8mELdDBZiuipKnkTJnZQOEslmaWWkMiRIBcYsWNVhw3zDJ3BBUUmMbf5DlXJhplrvE50s60cjYlzdkwhll52j6UgqaU7QIsgN%2Fz9DGegF2lpdYzo5fBoHeSKfina5OdI%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+etag: W/"5359d16c8a4c4db08227e484fd33b30b"
+content-encoding: br
+server: cloudflare
+cf-ray: a63dca53ddd61bdc-ATL
+alt-svc: h3=":443"; ma=86400
+
+
+## JS asset headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:55 GMT
+content-type: text/javascript
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=p9zNudXsaCvsxdUGCCrn0oZdlgbeFEDfXAI3jw3ByfKamAENgLiSdlf%2FZ4yqRjfG7iX7NHj7FO3f%2F4EYIS0uJKj1vm2HMG14NsQnyOQVUsoWSrJZWygl6iyBp9rKJiRzz4w%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+etag: W/"11432a5bd4817ff73bbf249cf16110c1"
+content-encoding: br
+server: cloudflare
+cf-ray: a63dca54ee96452b-ATL
+alt-svc: h3=":443"; ma=86400
+
+
+## font asset headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:56 GMT
+content-type: font/woff2
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+etag: "75c8e341a67fe008162a3f9b66604b78"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hJ23wK79dyAJk8ui7SkXbOT8VOVAzuO%2FIoJlfLAmj3GpGHsu6jOltHCdb%2B%2Fy7VRKQQw9Nxs7sdPH4yQF2uB24kpB1YqY1020jCMOCu7cgT9T3t3cZjGcTk25JjXkUHEDd50%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca55d9072786-MIA
+alt-svc: h3=":443"; ma=86400
+
+
+## hero video headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:56 GMT
+content-type: video/webm
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+etag: "5e4291f427a061c47121a717ed8c0d18"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1c7s8vK1%2Biia8lCYPQ%2B7cHfrtfch2%2BdeA9GyeZens4ZdY1zqiQp%2BV30ygF%2Ba6rTWJIARpDzY7R8PslWdGCxQ0q2Q2WNvQQVyH5vPSgZQnzy7hE3NfzXoyMd5VYgk%2BJ2TTJI%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca573f76221a-MIA
+alt-svc: h3=":443"; ma=86400
+
+
+## hero mp4 headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:56 GMT
+content-type: video/mp4
+cf-cache-status: MISS
+cache-control: public, max-age=0, must-revalidate
+etag: "19792465defdd59b3b6ae8d34d687f10"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=t6ftnaTZYJHNOuSnqGUxQh1NKV03BO2L5WMgnNozenphthpm1J1HUAag7cyDBzQ7SqmMz%2BtiJfuOEl%2F3MQm%2BFRqCgOe92rPhPxgC9cuFvF02S3Qd7W5RnZv1PgT6g3sSLlI%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca586e35ba35-ATL
+alt-svc: h3=":443"; ma=86400
+
+
+## poster headers
+HTTP/2 200 
+date: Wed, 02 Dec 2026 22:32:56 GMT
+content-type: image/webp
+cf-cache-status: HIT
+cache-control: public, max-age=0, must-revalidate
+etag: "701b0035e0cdfe341c0325f36bc19598"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VKU4l1hH1wxfMkvnpxxR18y4azHxlsEvGTE1tHEdCG3c6%2F0Pin0wT5kWVB3432%2FqssBgVbhQLmAJjaoQnNYjs%2Fx2URzc7T1rIsQfSFyLIp5Kt24Eck90YmDP9kg1iL%2FLrrI%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a63dca5bd83ebd60-ATL
+alt-svc: h3=":443"; ma=86400
+
+
+## http->https
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 22:32:57 GMT
+Content-Type: text/html
+Connection: keep-alive
+CF-Cache-Status: HIT
+
+## www
+HTTP/2 301 
+date: Wed, 02 Dec 2026 22:32:57 GMT
+location: https://mybookstead.com/
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xomC0JZAli2KqY1ROvhDQxZzCxKkzlqbRF5hyH0NlVsu3ECxbJXfioEUBHhT140GTybHcYaZZ5feDuLUsHrPOpj7FNOunIoUxqkDAqnVrFhlBgJTCkLklaMdo7a8lqhsYTKpvITs"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+
+## no trailing slash /security
+HTTP/2 307 
+date: Wed, 02 Dec 2026 22:32:57 GMT
+location: /security/
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+
+## robots.txt
+User-agent: *
+Allow: /
+
+## sitemap/security.txt/favicon/manifest status
+sitemap.xml 404 text/html
+.well-known/security.txt 200 text/plain
+favicon.ico 404 text/html
+manifest.webmanifest 404 text/html
+humans.txt 404 text/html
+ads.txt 404 text/html
+
+## timing (5 runs home, curl)
+dns 0.005221 connect 0.048240 tls 0.161510 ttfb 0.249579 total 0.250605 size 1198 http 2
+dns 0.005299 connect 0.031141 tls 0.070797 ttfb 0.123882 total 0.125930 size 1198 http 2
+dns 0.005919 connect 0.044774 tls 0.093552 ttfb 0.236349 total 0.236657 size 1198 http 2
+dns 0.004874 connect 0.029855 tls 0.068762 ttfb 0.153204 total 0.154154 size 1198 http 2
+dns 0.004729 connect 0.029764 tls 0.063129 ttfb 0.113266 total 0.113475 size 1198 http 2
+
+## TLS
+* ALPN: curl offers h2,http/1.1
+* SSL connection using TLSv1.3 / AEAD-CHACHA20-POLY1305-SHA256 / [blank] / UNDEF
+* ALPN: server accepted h2
+*  subject: CN=mybookstead.com
+*  start date: Dec  2 16:09:00 2026 GMT
+*  expire date: Mar  2 17:08:57 2027 GMT
+*  issuer: C=US; O=Google Trust Services; CN=WE1
+
+## compression check (home html, no accept-encoding vs br)
+plain 1198
+br 467
+css br 9585
+css plain 48544
+js br 47691
+js plain 145180

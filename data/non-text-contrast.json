@@ -1,0 +1,145 @@
+[
+ {
+  "page": "home",
+  "selector": "#calc-premium",
+  "type": "text",
+  "borderPx": 1,
+  "borderColor": "rgb(163, 163, 163)",
+  "fieldFill": "rgb(255, 255, 255)",
+  "parentBg": "rgb(251,250,247)",
+  "borderVsParent": 2.42,
+  "fillVsParent": 1.04
+ },
+ {
+  "page": "home",
+  "selector": "#pay-page",
+  "type": "text",
+  "borderPx": 1,
+  "borderColor": "rgb(163, 163, 163)",
+  "fieldFill": "rgb(255, 255, 255)",
+  "parentBg": "rgb(241,239,233)",
+  "borderVsParent": 2.19,
+  "fillVsParent": 1.15
+ },
+ {
+  "page": "home",
+  "selector": "input[name=pay-plan]",
+  "type": "radio",
+  "borderPx": 0,
+  "borderColor": "rgb(14, 31, 59)",
+  "fieldFill": "rgba(0, 0, 0, 0)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": null,
+  "fillVsParent": null
+ },
+ {
+  "page": "waitlist",
+  "selector": "#wl-email",
+  "type": "email",
+  "borderPx": 1,
+  "borderColor": "rgb(227, 224, 216)",
+  "fieldFill": "rgb(255, 255, 255)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": 1.32,
+  "fillVsParent": 1
+ },
+ {
+  "page": "waitlist",
+  "selector": "#wl-consent",
+  "type": "checkbox",
+  "borderPx": 0,
+  "borderColor": "rgb(14, 31, 59)",
+  "fieldFill": "rgba(0, 0, 0, 0)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": null,
+  "fillVsParent": null
+ },
+ {
+  "page": "demo-essential",
+  "selector": "input[name=name]",
+  "type": "text",
+  "borderPx": 1,
+  "borderColor": "rgb(223, 227, 234)",
+  "fieldFill": "rgb(251, 251, 249)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": 1.29,
+  "fillVsParent": 1.04
+ },
+ {
+  "page": "demo-essential",
+  "selector": "input[name=phone]",
+  "type": "tel",
+  "borderPx": 1,
+  "borderColor": "rgb(223, 227, 234)",
+  "fieldFill": "rgb(251, 251, 249)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": 1.29,
+  "fillVsParent": 1.04
+ },
+ {
+  "page": "demo-essential",
+  "selector": "select[name=line]",
+  "type": "select-one",
+  "borderPx": 1,
+  "borderColor": "rgb(223, 227, 234)",
+  "fieldFill": "rgb(251, 251, 249)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": 1.29,
+  "fillVsParent": 1.04
+ },
+ {
+  "page": "demo-essential",
+  "selector": "textarea[name=message]",
+  "type": "textarea",
+  "borderPx": 1,
+  "borderColor": "rgb(223, 227, 234)",
+  "fieldFill": "rgb(251, 251, 249)",
+  "parentBg": "rgb(255,255,255)",
+  "borderVsParent": 1.29,
+  "fillVsParent": 1.04
+ },
+ {
+  "page": "demo-calculator",
+  "selector": "input[name=name]",
+  "type": "text",
+  "borderPx": 1,
+  "borderColor": "rgb(46, 60, 88)",
+  "fieldFill": "rgb(15, 23, 42)",
+  "parentBg": "rgb(26,36,56)",
+  "borderVsParent": 1.41,
+  "fillVsParent": 1.15
+ },
+ {
+  "page": "demo-calculator",
+  "selector": "input[name=phone]",
+  "type": "tel",
+  "borderPx": 1,
+  "borderColor": "rgb(46, 60, 88)",
+  "fieldFill": "rgb(15, 23, 42)",
+  "parentBg": "rgb(26,36,56)",
+  "borderVsParent": 1.41,
+  "fillVsParent": 1.15
+ },
+ {
+  "page": "demo-calculator",
+  "selector": "select[name=line]",
+  "type": "select-one",
+  "borderPx": 1,
+  "borderColor": "rgb(46, 60, 88)",
+  "fieldFill": "rgb(15, 23, 42)",
+  "parentBg": "rgb(26,36,56)",
+  "borderVsParent": 1.41,
+  "fillVsParent": 1.15
+ },
+ {
+  "page": "demo-calculator",
+  "selector": "textarea[name=message]",
+  "type": "textarea",
+  "borderPx": 1,
+  "borderColor": "rgb(46, 60, 88)",
+  "fieldFill": "rgb(15, 23, 42)",
+  "parentBg": "rgb(26,36,56)",
+  "borderVsParent": 1.41,
+  "fillVsParent": 1.15
+ }
+]

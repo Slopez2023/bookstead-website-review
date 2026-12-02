@@ -1,0 +1,5 @@
+How we use your email
+
+We keep your email, the date, the language and the box you ticked, only to tell you about Bookstead's launch and the founding places. We use Cloudflare to host the site and Resend to send the emails, and they may use it only for that. We don't sell your email or share it with anyone for their advertising. If you don't confirm your email, we delete it after 7 days. To stop spam we don't store your IP address, only an encrypted fingerprint of it, deleted after 2 days. If you unsubscribe, we keep only an encrypted fingerprint of your email, so we never write to you again. If Bookstead doesn't open, we delete the list. When the company that will run Bookstead is formed, the list moves to it, for this same use. To unsubscribe or ask us to delete it, use the link in any of our emails or write to info@mybookstead.com.
+
+I want to be among the first

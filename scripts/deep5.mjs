@@ -1,0 +1,12 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({executablePath:'/path/to/chrome-headless-shell'});
+const out=(k,v)=>console.log('### '+k+'\n'+(typeof v==='string'?v:JSON.stringify(v,null,1)));
+let page = await (await b.newContext({viewport:{width:1280,height:900}})).newPage();
+await page.goto('https://mybookstead.com/demo/professional/appointment/',{waitUntil:'networkidle'});
+out('DEMO form buttons', await page.evaluate(()=>[...document.querySelectorAll('form button,form [type=submit]')].map(b=>({t:b.innerText.trim().slice(0,40),type:b.type,disabled:b.disabled,aria:b.getAttribute('aria-disabled')}))));
+await page.goto('https://mybookstead.com/',{waitUntil:'networkidle'});
+out('HOME stats', await page.evaluate(()=>{const t=document.querySelector('main').innerText;const words=t.split(/\s+/).length;return {words,readMin:Math.round(words/220),ctaCount:[...document.querySelectorAll('a')].filter(a=>/among the first/.test(a.innerText)).length,h2s:[...document.querySelectorAll('h2')].map(h=>h.innerText.slice(0,55)),jargon:{FMO:(t.match(/\bFMO\b/g)||[]).length,EO:(t.match(/E&O/g)||[]).length,IMO:(t.match(/\bIMO\b/g)||[]).length,ACA:(t.match(/\bACA\b/g)||[]).length,CRM:(t.match(/\bCRM\b/g)||[]).length,OE:(t.match(/\bOE\b/g)||[]).length},fmoDefined:/FMO\s*\(|field marketing/i.test(t)}}));
+out('Connect plan mentioned on Templates page?', await (async()=>{await page.goto('https://mybookstead.com/templates/',{waitUntil:'networkidle'});return page.evaluate(()=>/Connect/.test(document.querySelector('main').innerText))})());
+out('Founders: any price mentioned?', await (async()=>{await page.goto('https://mybookstead.com/founders/',{waitUntil:'networkidle'});return page.evaluate(()=>(document.querySelector('main').innerText.match(/\$\s?\d+/g)||[]).length)})());
+out('Home: any dollar price for product?', await (async()=>{await page.goto('https://mybookstead.com/',{waitUntil:'networkidle'});return page.evaluate(()=>[...document.querySelector('main').innerText.matchAll(/.{30}\$\s?\d+.{20}/g)].map(m=>m[0]).slice(0,5))})());
+await b.close();

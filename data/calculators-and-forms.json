@@ -1,0 +1,1041 @@
+{
+ "commission": [
+  {
+   "name": "baseline",
+   "input": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $2,301 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "own commission lower than agency",
+   "input": [
+    "1200",
+    "80",
+    "40",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "80",
+    "40",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $4,800 a month",
+    "With your own office, after its monthly price: $2,301 a month",
+    "Difference: -$2,499 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "equal levels",
+   "input": [
+    "1200",
+    "50",
+    "50",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "50",
+    "50",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $3,000 a month",
+    "With your own office, after its monthly price: $2,901 a month",
+    "Difference: -$99 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "plan price larger than gain",
+   "input": [
+    "1200",
+    "40",
+    "42",
+    "1",
+    "500"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "42",
+    "1",
+    "500"
+   ],
+   "result": [
+    "With your agency: $480 a month",
+    "With your own office, after its monthly price: $4 a month",
+    "Difference: -$476 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "zero policies",
+   "input": [
+    "1200",
+    "40",
+    "80",
+    "0",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "0",
+    "99"
+   ],
+   "result": [
+    "With your agency: $0 a month",
+    "With your own office, after its monthly price: -$99 a month",
+    "Difference: -$99 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "zero price",
+   "input": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "0"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "0"
+   ],
+   "result": [
+    "Enter a number greater than 0."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "zero agency %",
+   "input": [
+    "1200",
+    "0",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "0",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $0 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $4,701 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "one field blank (price)",
+   "input": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    ""
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    ""
+   ],
+   "result": [],
+   "hasBadText": false
+  },
+  {
+   "name": "percent over 100",
+   "input": [
+    "1200",
+    "40",
+    "150",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "150",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $8,901 a month",
+    "Difference: $6,501 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "percent 100 both",
+   "input": [
+    "1200",
+    "100",
+    "100",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "100",
+    "100",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $6,000 a month",
+    "With your own office, after its monthly price: $5,901 a month",
+    "Difference: -$99 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "negative premium",
+   "input": [
+    "-1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $2,301 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "negative percent",
+   "input": [
+    "1200",
+    "-40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $2,301 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "letters",
+   "input": [
+    "abc",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [],
+   "hasBadText": false
+  },
+  {
+   "name": "thousands comma",
+   "input": [
+    "1,200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1,200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $2,301 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "european format 1.200,50",
+   "input": [
+    "1.200,50",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1.200,50",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "Enter a number greater than 0."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "decimals",
+   "input": [
+    "1200.50",
+    "40.5",
+    "80.25",
+    "5",
+    "99.99"
+   ],
+   "fieldsAfter": [
+    "1200.50",
+    "40.5",
+    "80.25",
+    "5",
+    "99.99"
+   ],
+   "result": [
+    "With your agency: $2,431 a month",
+    "With your own office, after its monthly price: $4,717 a month",
+    "Difference: $2,286 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "spaces and dollar sign",
+   "input": [
+    " $1200 ",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $2,400 a month",
+    "With your own office, after its monthly price: $4,701 a month",
+    "Difference: $2,301 a month"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "huge numbers",
+   "input": [
+    "999999999999",
+    "40",
+    "80",
+    "999999",
+    "99"
+   ],
+   "fieldsAfter": [
+    "999999999999",
+    "40",
+    "80",
+    "999999",
+    "99"
+   ],
+   "result": [
+    "Enter a number greater than 0.",
+    "Enter a whole number from 0 to 999."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "very long string",
+   "input": [
+    "1111111111111111111111111111111111111111",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "111111111111",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "Enter a number greater than 0."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "fractional policies",
+   "input": [
+    "1200",
+    "40",
+    "80",
+    "2.5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "1200",
+    "40",
+    "80",
+    "2.5",
+    "99"
+   ],
+   "result": [
+    "Enter a whole number from 0 to 999."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "scientific notation",
+   "input": [
+    "1e3",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "fieldsAfter": [
+    "13",
+    "40",
+    "80",
+    "5",
+    "99"
+   ],
+   "result": [
+    "With your agency: $26 a month",
+    "With your own office, after its monthly price: -$47 a month",
+    "Difference: -$73 a month"
+   ],
+   "hasBadText": false
+  }
+ ],
+ "compare": [
+  {
+   "name": "all five, Starter",
+   "input": [
+    "20",
+    "15",
+    "40",
+    "10",
+    "10"
+   ],
+   "plan": "Starter",
+   "result": [
+    "The Essential template includes this; the plan you chose does not, so it is left out of the result.",
+    "What you pay today for what you filled in",
+    "$85/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "all five, Essential",
+   "input": [
+    "20",
+    "15",
+    "40",
+    "10",
+    "10"
+   ],
+   "plan": "Essential",
+   "result": [
+    "What you pay today for what you filled in",
+    "$95/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "only one field",
+   "input": [
+    "25",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Starter",
+   "result": [
+    "The Essential template includes this; the plan you chose does not, so it is left out of the result.",
+    "What you pay today for what you filled in",
+    "$25/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "no fields, Starter chosen",
+   "input": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Starter",
+   "result": [
+    "The Essential template includes this; the plan you chose does not, so it is left out of the result."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "only appointments field, Starter (not included)",
+   "input": [
+    "",
+    "",
+    "",
+    "10",
+    ""
+   ],
+   "plan": "Starter",
+   "result": [
+    "The Essential template includes this; the plan you chose does not, so it is left out of the result."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "letters",
+   "input": [
+    "abc",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Essential",
+   "result": [],
+   "hasBadText": false
+  },
+  {
+   "name": "negative",
+   "input": [
+    "-20",
+    "15",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Essential",
+   "result": [
+    "What you pay today for what you filled in",
+    "$35/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "decimals",
+   "input": [
+    "19.99",
+    "14.5",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Essential",
+   "result": [
+    "What you pay today for what you filled in",
+    "$34.49/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "huge",
+   "input": [
+    "99999999999",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Essential",
+   "result": [
+    "Enter a number from 0 to 100,000."
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "comma",
+   "input": [
+    "1,200",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "plan": "Essential",
+   "result": [
+    "What you pay today for what you filled in",
+    "$1,200/mo",
+    "Prices aren't published yet."
+   ],
+   "hasBadText": false
+  }
+ ],
+ "life": [
+  {
+   "name": "baseline",
+   "input": [
+    "60000",
+    "10",
+    "200000",
+    "10000",
+    "50000",
+    "15000",
+    "50000",
+    "100000"
+   ],
+   "result": [
+    "$725,000",
+    "$875,000 in needs minus $150,000 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "assets exceed needs",
+   "input": [
+    "30000",
+    "5",
+    "0",
+    "0",
+    "0",
+    "10000",
+    "900000",
+    "500000"
+   ],
+   "result": [
+    "$0",
+    "$160,000 in needs minus $1,400,000 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "all zero",
+   "input": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$0",
+    "$0 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "all blank",
+   "input": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "result": [
+    "$0",
+    "$0 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "years zero",
+   "input": [
+    "60000",
+    "0",
+    "200000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$200,000",
+    "$200,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "negative income",
+   "input": [
+    "-60000",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$600,000",
+    "$600,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "letters in income",
+   "input": [
+    "abc",
+    "10",
+    "200000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$200,000",
+    "$200,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "comma format",
+   "input": [
+    "60,000",
+    "10",
+    "200,000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$800,000",
+    "$800,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "decimals",
+   "input": [
+    "60000.50",
+    "10.5",
+    "200000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$240,202,000",
+    "$240,202,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "huge",
+   "input": [
+    "999999999999",
+    "99",
+    "999999999999",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$40,999,999,999,959",
+    "$40,999,999,999,959 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  },
+  {
+   "name": "years 100",
+   "input": [
+    "60000",
+    "100",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "result": [
+    "$2,400,000",
+    "$2,400,000 in needs minus $0 you already have"
+   ],
+   "hasBadText": false
+  }
+ ],
+ "waitlist": {
+  "fields": [
+   {
+    "tag": "INPUT",
+    "id": "wl-email",
+    "name": null,
+    "type": "email",
+    "autocomplete": "email",
+    "inputmode": null,
+    "required": false,
+    "maxlength": 254,
+    "tabindex": null,
+    "ariaHidden": false,
+    "rect": "113,365 1054x46",
+    "style": "",
+    "cls": ""
+   },
+   {
+    "tag": "INPUT",
+    "id": "wl-consent",
+    "name": null,
+    "type": "checkbox",
+    "autocomplete": null,
+    "inputmode": null,
+    "required": false,
+    "maxlength": null,
+    "tabindex": null,
+    "ariaHidden": false,
+    "rect": "113,435 20x20",
+    "style": "",
+    "cls": "flex cursor-pointer items-start gap-3"
+   },
+   {
+    "tag": "INPUT",
+    "id": null,
+    "name": "hp_field_x7",
+    "type": "text",
+    "autocomplete": "off",
+    "inputmode": null,
+    "required": false,
+    "maxlength": null,
+    "tabindex": "-1",
+    "ariaHidden": true,
+    "rect": "-10000,587 187x24",
+    "style": "",
+    "cls": ""
+   },
+   {
+    "tag": "BUTTON",
+    "id": null,
+    "name": null,
+    "type": "submit",
+    "autocomplete": null,
+    "inputmode": null,
+    "maxlength": null,
+    "tabindex": null,
+    "ariaHidden": false,
+    "rect": "113,539 1054x48",
+    "style": "",
+    "cls": "space-y-5 rounded-xl border border-s-line bg-s-paper p-5 sm:"
+   }
+  ],
+  "blank": {
+   "label": "blank submit",
+   "focus": "wl-email",
+   "alerts": [
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Enter an email like name@example.com."
+    },
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Tick the box to join the list."
+    }
+   ],
+   "invalid": [
+    "wl-email",
+    "wl-consent"
+   ],
+   "describedby": [
+    "wl-email -> wl-email-err",
+    "wl-consent -> wl-consent-err"
+   ],
+   "submitDisabled": [
+    false
+   ]
+  },
+  "badEmail": {
+   "label": "bad email",
+   "focus": "wl-email",
+   "alerts": [
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Enter an email like name@example.com."
+    },
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Tick the box to join the list."
+    }
+   ],
+   "invalid": [
+    "wl-email",
+    "wl-consent"
+   ],
+   "describedby": [
+    "wl-email -> wl-email-err",
+    "wl-consent -> wl-consent-err"
+   ],
+   "submitDisabled": [
+    false
+   ]
+  },
+  "noTld": {
+   "label": "a@b (no dot)",
+   "focus": "wl-email",
+   "alerts": [
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Enter an email like name@example.com."
+    },
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Tick the box to join the list."
+    }
+   ],
+   "invalid": [
+    "wl-email",
+    "wl-consent"
+   ],
+   "describedby": [
+    "wl-email -> wl-email-err",
+    "wl-consent -> wl-consent-err"
+   ],
+   "submitDisabled": [
+    false
+   ]
+  },
+  "noConsent": {
+   "label": "valid email, no consent",
+   "focus": "wl-consent",
+   "alerts": [
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Tick the box to join the list."
+    }
+   ],
+   "invalid": [
+    "wl-consent"
+   ],
+   "describedby": [
+    "wl-consent -> wl-consent-err"
+   ],
+   "submitDisabled": [
+    false
+   ]
+  },
+  "longEmail": {
+   "label": "300-char email",
+   "focus": "wl-email",
+   "alerts": [
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Enter an email like name@example.com."
+    },
+    {
+     "role": "alert",
+     "live": null,
+     "text": "Tick the box to join the list."
+    }
+   ],
+   "invalid": [
+    "wl-email",
+    "wl-consent"
+   ],
+   "describedby": [
+    "wl-email -> wl-email-err",
+    "wl-consent -> wl-consent-err"
+   ],
+   "submitDisabled": [
+    false
+   ]
+  }
+ },
+ "storage": {
+  "localStorage": {},
+  "sessionStorage": {},
+  "cookies": "",
+  "cookiesViaContext": []
+ },
+ "compareDefaults": [
+  {
+   "label": "Starter",
+   "checked": false
+  },
+  {
+   "label": "Essential",
+   "checked": true
+  }
+ ]
+}

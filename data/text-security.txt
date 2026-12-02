@@ -1,0 +1,139 @@
+Security you can read.
+
+We run the offices, but we are not a member of yours. We don't open your book of business without your written permission, and every access is logged.
+
+Controls
+sign_in: own account
+Everyone signs in with their own account. No shared passwords.
+isolation: per office · every request
+Every record carries your office code, and the server checks each request against it.
+encryption: at rest · in transit
+Your data is encrypted at rest and in transit.
+provider_keys: encrypted per office · write-only
+Keys you paste are encrypted per office. We only see that a key is loaded, never the key.
+access_log: every access recorded
+Who entered and when is logged. Support enters your office only with your written permission.
+backups: daily · per office
+Daily backups with expiry. Closing an office deletes its data and its backups.
+What we never see
+Your clients' Social Security numbers, health data and payments
+Never stored here. They stay in your own quoting and enrollment accounts.
+Your password
+Only you. It stays with the sign-in service.
+Your card
+Handled by Stripe. We never see or store it.
+Your provider keys
+Shown to us only as "loaded".
+Your clients' records
+Only with your written permission, and the access is logged.
+Who is responsible for what
+BOOKSTEAD PROVIDES	THE AGENT IS RESPONSIBLE FOR
+The software, the app and the hosting	Keeping their Florida license, appointments and certifications active and current
+Security of the platform and of the agent's data	Everything they offer, recommend, sell and publish
+Page templates with notice texts reviewed once a year	Getting carrier approval for content about specific products
+Tools that help with compliance: consent records, quiet hours, do-not-call filters, exports	Contacting people only with their consent and following Marketplace and telemarketing rules
+A check of the license on the DFS public search, as a safeguard	Their decisions, their clients and their records under the law
+
+Our tools help you follow the rules, but using Bookstead does not make anyone compliant by itself. Bookstead does not review or approve agents' insurance decisions, recommendations or sales.
+
+Layers, from the outside in
+
+This describes the service as designed. An independent security review happens before the first office opens. We don't claim SOC 2 or HIPAA certification.
+
+01
+Separate installation from any other agency
+02
+Separate domains for agent pages and for the office
+03
+Own account for each person
+04
+Partition per office on every table
+05
+Roles: money only for the owner
+06
+Provider keys encrypted per office
+07
+Minimal data: no SSN, health data or payments
+08
+Encryption at rest and in transit
+09
+Daily backups per office
+10
+Cross-office attack tests before each release
+11
+No trackers and no bots answering about insurance
+12
+Written incident plan
+13
+Independent security review before the first office opens
+I want to be among the first
+
+Only licensed agents
+
+100%
+
+of your commission is yours.
+
+Bookstead never touches it: what your carriers or your FMO pay you stays yours. You pay a fixed monthly price, never a share of your commission.
+
+What is yours from day one
+
+The same rules are in our Terms of Service, not just on this page.
+
+01
+Your clients
+
+Every contact your page and your office create belongs to you from the first day. Your data lives apart from every other agent's, and you can export all of it whenever you want.
+
+02
+Leave when you want
+
+No long contract. If you cancel, you have 90 days to export everything, free and in open formats.
+
+03
+Reach people your way
+
+Inbound: your page, with consent for each channel: calls, WhatsApp and booking. Outbound: you contact people yourself, from your own phone, and the office shows who gave permission, do-not-call status and quiet hours. You decide who is contacted and when. Bookstead does not sell leads and never contacts anyone on its own.
+
+04
+A page connected to your office
+
+Every form on your page lands in your inbox with the consent it came with, in English or Spanish. No copying and pasting between tools.
+
+05
+Your name, your address
+
+Your page carries your name and your license, and can live on your own .com. Your own domain is always registered in your name, and if you ever leave, your domain and your records go with you.
+
+What changes with your own office
+What changes with your own office
+	With an agency	With your own office
+Your clients	Depends on your contract with the agency	Yours, and you can export them anytime
+Your commission	The agency keeps a share, as your contract says	What your carriers or your FMO pay you; Bookstead takes 0%
+What you pay	A share of each sale	A fixed monthly price for the software
+On your own	The agency may provide leads, contracts, training and support	Your own contracts, marketing and E&O; the office gives you the tools
+
+Every agency and every contract is different. This is not a promise of income or sales.
+
+What you get, as a spec
+
+No vanity numbers. These are the settings every office ships with.
+
+agent-office.config.yaml
+# Bookstead · what you get
+2
+lines: [the lines of your plan]# the lines of your plan, nothing else
+3
+languages: [en, es]# every page, both languages
+4
+commission_kept_by_us: 0%# we never touch your commission
+5
+offices_per_agent: 1# your clients never mix with anyone's
+6
+license_check: fl_dfs# checked on the DFS public search before anything goes live
+7
+consent_per_channel: [call, text, whatsapp]# logged with time
+8
+third_party_trackers: 0# no pixels, no outside analytics
+9
+export: anytime# your data leaves with you, free

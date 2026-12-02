@@ -1,0 +1,2164 @@
+{
+ "pages": {
+  "/": {
+   "title": "Bookstead: your agency, running",
+   "h1": [
+    "Your web page and\nyour insurance office,\nconnected."
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "See the plans",
+     "h": "#plans"
+    },
+    {
+     "t": "What you pay your agency: use the commission calculator",
+     "h": "/#numbers"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "See the demo of the Professional plan",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "Or do the math with your own numbers",
+     "h": "#numbers"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Pause background video",
+    ""
+   ],
+   "forms": 2,
+   "inputs": [
+    {
+     "n": "pay-page",
+     "t": "text",
+     "l": "Your page ($ per month)"
+    },
+    {
+     "n": "pay-form",
+     "t": "text",
+     "l": "Form with permissions ($ per month)"
+    },
+    {
+     "n": "pay-crm",
+     "t": "text",
+     "l": "CRM: contacts and follow-up ($ per month)"
+    },
+    {
+     "n": "pay-appts",
+     "t": "text",
+     "l": "Appointment requests that land in your office ($ per month)"
+    },
+    {
+     "n": "pay-policies",
+     "t": "text",
+     "l": "Record and status of your policies ($ per month)"
+    },
+    {
+     "n": "pay-plan",
+     "t": "radio",
+     "l": "Starter"
+    },
+    {
+     "n": "pay-plan",
+     "t": "radio",
+     "l": "Essential"
+    },
+    {
+     "n": "calc-premium",
+     "t": "text",
+     "l": "Annual premium of a policy ($)"
+    },
+    {
+     "n": "calc-agency",
+     "t": "text",
+     "l": "Your commission level with your agency (% of premium)"
+    },
+    {
+     "n": "calc-own",
+     "t": "text",
+     "l": "Your commission level with your own contracts (% of premium)"
+    },
+    {
+     "n": "calc-policies",
+     "t": "text",
+     "l": "Policies sold per month"
+    },
+    {
+     "n": "calc-price",
+     "t": "text",
+     "l": "What you pay per month for your office ($)"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nPause background video\nYour web page and\nyour insurance office,\nconnected.\n\nIn English and Spanish. Organize your book of business, keep the record of the permissions you are asked for, and keep 100% of your commissions.\n\nI want to be among the first\nSee the plans\nDaniel Rivera's office · demo\nInbox\n3\nPipeline\nClients\nDocuments\nConsent log\nCarmen R. · ES\ncall ✓\nLife\nRosa G. · ES\ncall ✓ WhatsApp ✓\nACA\nMike D. · EN\ntext ✓\nLife\nNew\n3\nContacted\n3\nQuote\n1\nApplied\n1\n\nEVENT LOG\n\n09:14 new contact · Life · consent: call ✓\n09:14 routed → Daniel Rivera's office · isolated\n09:14 consent logged · call ✓ text ✗ whatsapp ✗\nWhat every plan includes: your office\n\nThe same office in every plan, in English and Spanish. The pictures are the demo office, with fictional data.\n\n01\n\nMy day\n\nYour list for today: who to call or write, with each person's consent and do-not-contact status next to the name.\n\n02\nClients\n\nOne history per person, with their contacts, cases and policies. Duplicates are merged without losing anything.\n\n03\n\nSales\n\nWhere each case stands, in each line of your plan, with clear exits: not eligible, declined or withdrawn.\n\n04\nPolicies\n\nA record of each policy, with its status and its renewal date.\n\n05\nCommissions\n\nA record of what each carrier paid, matched against your statements. Bookstead never touches the money.\n\n06\nMessages and permissions\n\nMessages are prepared for you and you send them yourself, from your own phone or email. Each person's permission is recorded by channel, and hours from 8 to 8 and a third contact in 24 hours ask for a reason.\n\n07\nMy qualifications\n\nA record of your license, your appointments by carrier, your certifications and your E&O policy, with alerts for you before each one expires. You enter the data.\n\n08\n\nNumbers and security\n\nIndicators with their formula. Your office is apart from every other agent's. Export everything whenever you want, and if you cancel you have 90 days to do it.\n\nYour page and your office, connected\nEach form on your page arrives directly in your office.\nBookstead doesn't sell leads.\nThe permission is recorded for each channel (call, text, WhatsApp, email), with the date and the exact text accepted.\nHow a contact travels\n\nFrom your page to your follow-up, without passing through anyone else.\n\n1\n1.\nYour page's form\n\nA client asks about one of your lines, in English or Spanish.\n\nPOST /contact · lang=es\n\n2\n2.\nConsent per channel\n\nCall, text and WhatsApp are separate boxes. Each yes is logged with its time.\n\nconsent: call ✓ text ✗ whatsapp ✓\n\n3\n3.\nYour isolated office\n\nThe contact lands only in your inbox. Every request is checked against your office.\n\noffice: dr-0001 · owner only\n\n4\n4.\nYour follow-up\n\nIt enters your pipeline for that line, with reminders for you on the dates that matter. You contact the person yourself.\n\npipeline: aca → contacted\n\ncontact.json · demo\n{\n\n\"line\": \"aca\",\n\"lang\": \"es\",\n\"consent\": { \"call\": true, \"text\": false, \"whatsapp\": true, \"at\": \"09:14\" },\n\"office\": \"dr-0001\",\n\"visible_to\": \"owner\",\n\"stage\": \"contacted\",\n\"reminder\": \"OE · Nov 1\"\n}\nWhat you pay for separately today, already in your office\n\nType what you pay each month today for each of these. Leave blank what you don't pay for.\n\nYour page ($ per month)\n\nYour page in English and Spanish, hosted for you.\n\nForm with permissions ($ per month)\n\nThe form on your page records consent for each channel; an opt-out or do-not-contact always blocks contact.\n\nCRM: contacts and follow-up ($ per month)\n\nOne inbox, one history per person, a pipeline for each line in your plan and a list for today.\n\nAppointment requests that land in your office ($ per month)\n\nAppointment requests from your page arrive in your office.\n\nRecord and status of your policies ($ per month)\n\nA record of each policy, with its status and renewal date, kept in your office.\n\nCompare with this plan\nStarter\nEssential\n\nChoose a plan and fill in at least one amount to see the result.\n\nYou type every number; nothing is sent or saved. The total includes the one-time setup fee. Your office does not replace a dialer, mass texting or e-mail, your quoting or e-application tools, your E&O insurance or your leads. This is an example, not a promise of savings or income.\n\nWhat you pay your agency: use the commission calculator\n\nChoose how much your page works for you\nPlans: what is included and what each one costs, each price apart\nWhat you get\n\tStarter\tEssential\nRecommended\n\nFull office, in English and Spanish\t\nIncluded\t\nIncluded\nConnection to your page and record of permissions\t\nIncluded\t\nIncluded\nBilingual website with mobile version and legal pages\t\nIncluded\t\nIncluded\nLicense with a link to the Florida DFS search\t\nIncluded\t\nIncluded\nNo trackers or third-party ads\t\nIncluded\t\nIncluded\nLINES\tLife\nHealth (ACA): from Essential\n\tLife and Health (ACA)\nREACH OF YOUR PAGE\tA short page: photo, name, lines, call and WhatsApp, QR code and save-contact file\tEverything in Starter, plus a section per line, types of coverage, FAQ, key dates, hours and area\nANNUAL CONTENT UPDATE\tNot included\tWe update your content once a year: key dates, coverage descriptions and FAQs.\nWEB ADDRESS\tyourname.mybookstead.com\tyourname.mybookstead.com\nONE-TIME SETUP\tPrices aren't published yet.\n\nEach line needs your license for it. ACA also needs your Marketplace registration for the year.\n\nAlready have your page? Connect\n\nFor the agent who already has a website: a contact page that records each person's permission and sends every contact to your office, plus a button for your own page.\n\nLines: Life\n\nHealth (ACA): not included in Connect\n\nI want to be among the first\n\nPrices aren't published yet.\n\nEverything you get with Connect\nProfessional, coming later\n\nYour clients quote and apply for Life and ACA on their own, and you get the case in your office to review. It is",
+   "sw": 1280
+  },
+  "/office/": {
+   "title": "Try the office · Bookstead",
+   "h1": [
+    "Try the office. click anything"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "Open Essential page demo",
+     "h": "/demo/essential/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "Try the demo office above",
+     "h": "#tour-title"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "01Your page",
+    "02Your office",
+    "03Compliance tools",
+    "04Your data",
+    "Inbox\n6",
+    "Pipeline",
+    "Documents",
+    "Indicators",
+    "Money",
+    "Carmen R. · ES · 09:14\nCall\nText\nWhatsApp\nLife",
+    "Luis P. · EN · 09:16\nCall\nText\nWhatsApp\nACA",
+    "Ana M. · ES · Mon\nCall\nText\nWhatsApp\nLife",
+    "Jorge T. · EN · Mon\nCall\nText\nWhatsApp\nACA",
+    "Rosa G. · ES · Sun\nCall\nText\nWhatsApp\nACA",
+    "Mike D. · EN · Sat\nCall\nText\nWhatsApp\nLife",
+    "In an agency or IMO",
+    "Independent (WhatsApp & Excel)",
+    "Captive (single carrier)",
+    "Licensed on pause",
+    "Cost, chargebacks & call nerves",
+    "See your data & export tab"
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nDemo: fictional agent. This page doesn't sell insurance or collect data.\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nTry the office. click anything\n\nA demo office with fictional clients that runs only in your browser. Nothing you do here is saved or sent.\n\nThe tour\n01Your page\n02Your office\n03Compliance tools\n04Your data\ndanielrivera · office\nDemo office · fictional data\nInbox\n6\nPipeline\nDocuments\nIndicators\nMoney\nCarmen R. · ES · 09:14\nCall\nText\nWhatsApp\nLife\nLuis P. · EN · 09:16\nCall\nText\nWhatsApp\nACA\nAna M. · ES · Mon\nCall\nText\nWhatsApp\nLife\nJorge T. · EN · Mon\nCall\nText\nWhatsApp\nACA\nRosa G. · ES · Sun\nCall\nText\nWhatsApp\nACA\nMike D. · EN · Sat\nCall\nText\nWhatsApp\nLife\nYour office, working\nInbox with every contact and its consent\nClient record with timeline and document records\nA pipeline for each line in your plan\nMoney is visible only to the office owner\n\nTAILORED WALKTHROUGH\n\nSee what fits your current setup\n\nChoose the scenario closest to where you are today. Bookstead works on a flat fee with 0 % commission share so you can organize your daily work and your own client records.\n\nIn an agency or IMO\nIndependent (WhatsApp & Excel)\nCaptive (single carrier)\nLicensed on pause\nCost, chargebacks & call nerves\n\nAGENCY / IMO TRANSITION\n\nBuilding your own base while in transition\n\nYOUR REALITY TODAY\n\nYou already produce, but the agency controls the client files, releases take months, and prospects get scattered across DMs and spreadsheets.\n\nHOW BOOKSTEAD BRINGS ORDER\nFlat fee and 0 % commission share: what your carriers or FMO pay you stays yours.\nYour own client inbox, timeline and full data export whenever you decide to move.\nA bilingual page under your name with your Florida DFS license link, ready at your own pace.\nCheck your agency contract: some limit taking clients or files with you. The export covers what you record in Bookstead.\n\nWHERE TO LOOK FIRST IN THIS DEMO\n\nSee your data & export tab\nOpen Essential page demo\nYour own structure in parallel · Agency / IMO transition\n\nBuilt for licensed agents doing real work\n\nBookstead is a daily workspace, not a shortcut. It does not sell leads, does not promise clients or income, and never replaces insurer underwriting: final approval and terms always belong to the carrier.\n\nYOUR PRACTICE, YOUR TERMS\n\nBuild your own book of business, at your own pace\n\nLess stress, clear daily order and the tools to run your independent practice: your page, your office and your records.\n\n100 % of your commission\n\nFlat fee and 0 % commission share. What your carriers or FMO pay you stays yours.\n\nAt your own pace\n\nNo recruiting pressure, no MLM ladders and no long-term lock-in.\n\nYour book stays yours\n\nEvery contact, note and approval record stays organized under your name, with full export anytime.\n\nI want to be among the first\nTry the demo office above\nWorks with your accounts\n\nYou connect your own accounts. Names appear here once each provider confirms in writing.\n\nQuoting platform\nEnrollment platform\nWhatsApp\nStripe, for your billing with us\nWhat your office can do\n\nOnly what works from the first day. Open the demo office above and try it with fictional data.\n\nA list for today\n\nWho to call or write today, with each person's consent and do-not-contact status next to the name.\n\nOne history per person\n\nEvery contact, note, policy and task in one record.\n\nA pipeline for each line in your plan\n\nWhere each case stands, in each line of your plan.\n\nYour page's form lands here\n\nEach form on your page arrives in your inbox with the consent it came with.\n\nPolicies and renewals\n\nA record of each policy, its status and its renewal date. Notices of renewals and expiries are for you; nothing goes out to your clients.\n\nCommissions on record\n\nWhat each carrier paid, matched against your statements. A record only: Bookstead never touches the money.\n\nDuplicates merged with care\n\nTwo records of the same person become one without losing their history.\n\nDo-not-contact always respected\n\nAn opt-out or a do-not-contact blocks contact, every time.\n\nService after the sale\n\nService tasks after a sale, each with its steps.\n\nNumbers with their formula\n\nEvery indicator shows how it is calculated.\n\nYour data leaves with you\n\nExport everything. If you cancel, you have 90 days to export it, free and in open formats.\n\nFor your agency, later\n\nIt doesn't exist yet. It has no date or price, and it is not sold or reserved.\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/templates/": {
+   "title": "Templates · Bookstead",
+   "h1": [
+    "Two templates, two jobs"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "",
+     "h": "/demo/card/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "See live demo\n: Starter",
+     "h": "/demo/card/"
+    },
+    {
+     "t": "",
+     "h": "/demo/essential/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "See live demo\n: Essential",
+     "h": "/demo/essential/"
+    },
+    {
+     "t": "",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "See the demo of the Professional plan",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    ""
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 1,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nTwo templates, two jobs\n\nSame data, same fixed block of notices, same speed. What changes is how much each page explains and does for your clients.\n\n01 · A short page: get found, with your license linked\n\nStarter\n\nFor the agent who needs one clear place to send people: your photo, your license and how to reach you, in English and Spanish, on one short page.\n\nLines: Life\n\nHealth (ACA): from Essential\n\nPrices aren't published yet.\n\nI want to be among the first\nSee live demo\n: Starter\nEverything you get with Starter\n\n02 · Explains: the client understands before calling\n\nEssential\n\nFor the agent whose clients want to understand the coverage before they call: a section per line you sell, the types of coverage in plain words, key dates and appointment requests, all on one page.\n\nLines: Life and Health (ACA)\n\nPrices aren't published yet.\n\nI want to be among the first\nSee live demo\n: Essential\nEverything you get with Essential\nProfessional, coming later\n\nYour clients quote and apply for Life and ACA on their own, and you get the case in your office to review. It isn't available yet: it has no date or price, and it can't be bought or reserved.\n\nLife and Health (ACA), plus Life and ACA self-service\n\nSee the demo of the Professional plan\nOn every package\nNo minimum term\nNo percentage of your commissions\nNo charge per lead or per policy\nExtras, each with its own price\n\nYour own domain\n\nYour page on your own .com. You register it in your name; we connect it.\n\nFor Starter and Essential\n\nSide by side\n\tStarter\tEssential\nJOB\tA short page: get found, with your license linked\tExplains: the client understands before calling\nSHAPE\tOne short page\tOne long page, by sections\nDEPTH\tA clear paragraph per line\tTypes per line and FAQ\nTOOLS\tSave contact, QR code, WhatsApp, call\tStarter + key dates + appointment requests\nTRUST\tLicense with the DFS link\t+ carriers you're appointed with\nFIXED BLOCK\tSame in both\tSame in both\nWhat live agent pages usually miss, and these don't\n\nWe write the content once for every agent, in English and Spanish. The notice texts are reviewed once a year. You don't write anything.\n\n01\nThe same explanation in Spanish as in English\n02\nThe license with a link to verify it\n03\nThe notices the law requires, in the right place\n04\nWhatsApp with consent\n05\nKey dates kept up to date each year\n06\nFast pages with no tracking\nI want to be among the first\n\nOnly licensed agents\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/security/": {
+   "title": "Security · Bookstead",
+   "h1": [
+    "Security you can read."
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    ""
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nSecurity you can read.\n\nWe run the offices, but we are not a member of yours. We don't open your book of business without your written permission, and every access is logged.\n\nControls\nsign_in: own account\nEveryone signs in with their own account. No shared passwords.\nisolation: per office · every request\nEvery record carries your office code, and the server checks each request against it.\nencryption: at rest · in transit\nYour data is encrypted at rest and in transit.\nprovider_keys: encrypted per office · write-only\nKeys you paste are encrypted per office. We only see that a key is loaded, never the key.\naccess_log: every access recorded\nWho entered and when is logged. Support enters your office only with your written permission.\nbackups: daily · per office\nDaily backups with expiry. Closing an office deletes its data and its backups.\nWhat we never see\nYour clients' Social Security numbers, health data and payments\nNever stored here. They stay in your own quoting and enrollment accounts.\nYour password\nOnly you. It stays with the sign-in service.\nYour card\nHandled by Stripe. We never see or store it.\nYour provider keys\nShown to us only as \"loaded\".\nYour clients' records\nOnly with your written permission, and the access is logged.\nWho is responsible for what\nBOOKSTEAD PROVIDES\tTHE AGENT IS RESPONSIBLE FOR\nThe software, the app and the hosting\tKeeping their Florida license, appointments and certifications active and current\nSecurity of the platform and of the agent's data\tEverything they offer, recommend, sell and publish\nPage templates with notice texts reviewed once a year\tGetting carrier approval for content about specific products\nTools that help with compliance: consent records, quiet hours, do-not-call filters, exports\tContacting people only with their consent and following Marketplace and telemarketing rules\nA check of the license on the DFS public search, as a safeguard\tTheir decisions, their clients and their records under the law\n\nOur tools help you follow the rules, but using Bookstead does not make anyone compliant by itself. Bookstead does not review or approve agents' insurance decisions, recommendations or sales.\n\nLayers, from the outside in\n\nThis describes the service as designed. An independent security review happens before the first office opens. We don't claim SOC 2 or HIPAA certification.\n\n01\nSeparate installation from any other agency\n02\nSeparate domains for agent pages and for the office\n03\nOwn account for each person\n04\nPartition per office on every table\n05\nRoles: money only for the owner\n06\nProvider keys encrypted per office\n07\nMinimal data: no SSN, health data or payments\n08\nEncryption at rest and in transit\n09\nDaily backups per office\n10\nCross-office attack tests before each release\n11\nNo trackers and no bots answering about insurance\n12\nWritten incident plan\n13\nIndependent security review before the first office opens\nI want to be among the first\n\nOnly licensed agents\n\n100%\n\nof your commission is yours.\n\nBookstead never touches it: what your carriers or your FMO pay you stays yours. You pay a fixed monthly price, never a share of your commission.\n\nWhat is yours from day one\n\nThe same rules are in our Terms of Service, not just on this page.\n\n01\nYour clients\n\nEvery contact your page and your office create belongs to you from the first day. Your data lives apart from every other agent's, and you can export all of it whenever you want.\n\n02\nLeave when you want\n\nNo long contract. If you cancel, you have 90 days to export everything, free and in open formats.\n\n03\nReach people your way\n\nInbound: your page, with consent for each channel: calls, WhatsApp and booking. Outbound: you contact people yourself, from your own phone, and the office shows who gave permission, do-not-call status and quiet hours. You decide who is contacted and when. Bookstead does not sell leads and never contacts anyone on its own.\n\n04\nA page connected to your office\n\nEvery form on your page lands in your inbox with the consent it came with, in English or Spanish. No copying and pasting between tools.\n\n05\nYour name, your address\n\nYour page carries your name and your license, and can live on your own .com. Your own domain is always registered in your name, and if you ever leave, your domain and your records go with you.\n\nWhat changes with your own office\nWhat changes with your own office\n\tWith an agency\tWith your own office\nYour clients\tDepends on your contract with the agency\tYours, and you can export them anytime\nYour commission\tThe agency keeps a share, as your contract says\tWhat your carriers or your FMO pay you; Bookstead takes 0%\nWhat you pay\tA share of each sale\tA fixed monthly price for the software\nOn your own\tThe agency may provide leads, contracts, training and support\tYour own contracts, marketing and E&O; the office gives you the tools\n\nEvery agency and every contract is different. This is not a promise of income or sales.\n\nWhat you get, as a spec\n\nNo vanity numbers. These are the settings every office ships with.\n\nagent-office.config.yaml\n# Bookstead · what you get\n2\nlines: [the lines of your plan]# the lines of your plan, nothing else\n3\nlanguages: [en, es]# every page, both languages\n4\ncommission_kept_by_us: 0%# we never touch your commission\n5\noffices_per_agent: 1# your clients never mix with anyone's\n6\nlicense_check: fl_dfs# checked on the DFS public search before anything goes live\n7\nconsent_per_channel: [call, text, whatsapp]# logged with time\n8\nthird_party_trackers: 0# no pixels, no outside analytics\n9\nexport: anytime# your data leaves with you, free\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consume",
+   "sw": 1280
+  },
+  "/founders/": {
+   "title": "Founding agents · Bookstead",
+   "h1": [
+    "Ten founding places"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    ""
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nTen founding places\n\nWe are opening Bookstead with 10 founding agents who help shape the office.\n\nfounding_places\n\n10 of 10 places open\n\nWhat founders get\n01\nA founding monthly price for 12 months, then the list price, depending on the template\n02\nA \"Suggest an improvement\" button in your office that goes straight to the people building it\n03\nNew features first, before general release\nWhat we ask\n01\nYour opinion once a month, in a short form inside your office. It's voluntary and doesn't change your price.\n02\nHonest reports when something doesn't work\n03\nIf you share your opinion publicly, say that you received founding pricing; if we share it, we'll say so too.\nHow to apply\n01\nLeave your email on the waiting list\n02\nWe'll tell you first when we open\n03\nWe review each application and check your license on the DFS public search\nThe rules\n01\nYour place is taken with your first payment. There are 10 in total, and a place that ends is never offered again.\n02\nThe founding price is yours alone; it can't be transferred.\n03\nIf you cancel, you lose the founding price and your place. If you come back, you pay the list price.\n04\nIf a payment fails and you catch up before your account ends, you keep your price.\nI want to be among the first\n\nOnly licensed agents\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/whats-new/": {
+   "title": "What's new · Bookstead",
+   "h1": [
+    "What's new"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    ""
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nWhat's new\n\nDated notes on the real progress of the product. It is in development: nothing is for sale yet.\n\nNovember 23, 2026\ndesign\n\nSales site redesign: live office and demo office\n\nThe sales site now shows the product working, with a demo office you can click through.\n\nNovember 23, 2026\ntemplates\n\nAgent templates with a Personalize panel\n\nStarter and Essential, in English and Spanish. 54 combinations per template tested for contrast at phone and desktop sizes.\n\nNovember 23, 2026\nsecurity\n\nSecurity model written down\n\nOne office per agent, provider keys encrypted per office and shown only as loaded, access log and daily backups.\n\nNovember 25, 2026\nproduct\n\nNew name: Bookstead\n\nThe product is now called Bookstead, with a provisional logo while the final one is prepared. Same product, same rules.\n\nNovember 23, 2026\nproduct\n\nAddresses decided\n\nAgent pages on their own domain, separate from sign-in and the office.\n\nNovember 21, 2026\nreview\n\nFull review of the client and agent flows\n\nFrom the first visit to the policy, and from purchase to an agent leaving with their data.\n\nNovember 18, 2026\noffice\n\nOffice pilot with fictional data\n\nSeparate offices, suspension, export, backup and restore, tested with fictional offices.\n\nI want to be among the first\n\nOnly licensed agents\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/waitlist/": {
+   "title": "Launch planned for January 2027 · Bookstead",
+   "h1": [
+    "Launch planned for January 2027"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "founding rules",
+     "h": "/founders/#founder-rules"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "I want to be among the first"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "wl-email",
+     "t": "email",
+     "l": "Your email"
+    },
+    {
+     "n": "wl-consent",
+     "t": "checkbox",
+     "l": "I agree that Bookstead may email me about its launch and the founding places. I can unsubscribe at any time."
+    },
+    {
+     "n": "hp_field_x7",
+     "t": "text",
+     "l": "Leave empty "
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nLaunch planned for January 2027\n\nWe are not taking orders yet. If you're interested, leave your email and we'll tell you first when we open. The first 10 founding agents get the founding monthly price for their first 12 months.\n\nYour email\nI agree that Bookstead may email me about its launch and the founding places. I can unsubscribe at any time.\n\nHow we use your email\n\nLeave empty \nI want to be among the first\n\nSigning up is free and doesn't commit you to anything. It doesn't hold your place: as the founding rules say, a place is taken with the first payment and is for agents with an active license. When we open, we tell those on the list first, in the order they confirmed their email. Bookstead may open first in some states; we'll tell you which.\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/demo/professional/": {
+   "title": "Daniel Rivera · Professional demo",
+   "h1": [
+    "A plan for your family's coverage, step by step."
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Read the guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Life insurance calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Read the guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Life insurance\nTerm and permanent coverage for the people wh",
+     "h": "/demo/professional/life/"
+    },
+    {
+     "t": "ACA Marketplace plans\nIndividual and family health plans fro",
+     "h": "/demo/professional/aca/"
+    },
+    {
+     "t": "01\nHow much life insurance?\nAn illustrative estimate in your",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "02\nGuides library\nShort guides in English and Spanish.",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "03\nPrepare your appointment\nWhat to bring, and a time to tal",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Thu, Dec 3",
+    "Fri, Dec 4",
+    "Mon, Dec 7",
+    "Tue, Dec 8",
+    "Wed, Dec 9",
+    "10:00 AM",
+    "11:30 AM",
+    "2:00 PM",
+    "4:30 PM",
+    "Demo form",
+    "Is there a cost to talk with you?",
+    "Do you work for the government?",
+    "Can we talk in Spanish?",
+    "What should I have ready?",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":rb:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":rb:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":rb:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\n\nIndependent insurance agent · Central Florida\n\nA plan for your family's coverage, step by step.\n\nAdvice by appointment: we review what you have, what you need and the options from the carriers I'm appointed with, before you decide.\n\nBook a consultation\nRead the guides\nDaniel Rivera\nFL license DEMO-000000 · NPN 0000000\nHow the advice works\n01\nPrepare. A short list of what to bring.\n02\nReview. Your needs and the options, side by side.\n03\nDecide. At your pace. The carrier confirms price and approval.\n\nNext opening: Tuesday 10:00 am · video or phone (demo)\n\nBefore we meet\n\nLife insurance calculator\nRead the guides\nAdvice by line\n\nEach line has its own page, with in-depth guides and the questions worth asking.\n\nLife insurance\nTerm and permanent coverage for the people who depend on you.\nSee details\n: Life insurance\nACA Marketplace plans\nIndividual and family health plans from the Health Insurance Marketplace.\nSee details\n: ACA Marketplace plans\nTools for your decision\n01\nHow much life insurance?\nAn illustrative estimate in your browser. Nothing is sent.\n02\nGuides library\nShort guides in English and Spanish.\n03\nPrepare your appointment\nWhat to bring, and a time to talk.\nAbout me\n\nI'm Daniel Rivera, an independent insurance agent based in Orlando. I help individuals and families across Central Florida compare their options and understand them before they decide. I work in English and Spanish, by phone, video or in person.\n\nLicense\nFL DEMO-000000 · NPN 0000000\nLife and health agent (demo)\nCarriers I'm appointed with\nCarrier A\nCarrier B\nDemo names. A real page lists only the carriers the agent declares.\nLicensed since\nTaken from the DFS record after the license check (demo)\nGuides for clients\n\nShort reads to prepare before we talk. Illustrative guides for this demo.\n\nBefore your first call\nWhat to have ready so we use your time well.\nRead the guide\nLost your job coverage?\nHow a Special Enrollment Period works.\nRead the guide\nBook a time to talk\n\nPick a day and time for a phone or video call.\n\nDemo: this calendar is not connected. No appointment is made.\n\nDay\nThu, Dec 3\nFri, Dec 4\nMon, Dec 7\nTue, Dec 8\nWed, Dec 9\nChoose a time\n10:00 AM\n11:30 AM\n2:00 PM\n4:30 PM\nDemo form\n\nDemo: this calendar is not connected. No appointment is made.\n\nWhere and when\nCounties I serve\nOrange\nOsceola\nSeminole\nLake\nPolk\nVolusia\nHours\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nHow we can meet\nIn person in Orlando\nBy phone\nBy video call\nFrequently asked questions\nIs there a cost to talk with you?\nDo you work for the government?\nCan we talk in Spanish?\nWhat should I have ready?\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/waitlist/privacy/": {
+   "title": "How we use your email · Bookstead",
+   "h1": [
+    "How we use your email"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "Bookstead",
+     "h": "/"
+    },
+    {
+     "t": "Office",
+     "h": "/office/"
+    },
+    {
+     "t": "Templates",
+     "h": "/templates/"
+    },
+    {
+     "t": "Security",
+     "h": "/security/"
+    },
+    {
+     "t": "Founders",
+     "h": "/founders/"
+    },
+    {
+     "t": "What's new",
+     "h": "/whats-new/"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "I want to be among the first",
+     "h": "/waitlist/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol",
+    ""
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\n\nLaunch planned for January 2027 · we are not taking orders yet\n\nBookstead\nOffice\nTemplates\nSecurity\nFounders\nWhat's new\nEN\nEnglish\nES\nEspañol\nI want to be among the first\nHow we use your email\n\nWe keep your email, the date, the language and the box you ticked, only to tell you about Bookstead's launch and the founding places. We use Cloudflare to host the site and Resend to send the emails, and they may use it only for that. We don't sell your email or share it with anyone for their advertising. If you don't confirm your email, we delete it after 7 days. To stop spam we don't store your IP address, only an encrypted fingerprint of it, deleted after 2 days. If you unsubscribe, we keep only an encrypted fingerprint of your email, so we never write to you again. If Bookstead doesn't open, we delete the list. When the company that will run Bookstead is formed, the list moves to it, for this same use. To unsubscribe or ask us to delete it, use the link in any of our emails or write to info@mybookstead.com.\n\nI want to be among the first\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/demo/essential/": {
+   "title": "Daniel Rivera · Essential demo",
+   "h1": [
+    "Which coverage do you want to understand?"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/essential/"
+    },
+    {
+     "t": "Coverage",
+     "h": "#hero-q"
+    },
+    {
+     "t": "Key dates",
+     "h": "#dates"
+    },
+    {
+     "t": "FAQ",
+     "h": "#faq"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Get a quote",
+     "h": "#contact"
+    },
+    {
+     "t": "Life insurance\nHow term, permanent and final expense differ",
+     "h": "#line-life"
+    },
+    {
+     "t": "ACA Marketplace plans\nMarketplace plans, tax credits and the",
+     "h": "#line-aca"
+    },
+    {
+     "t": "See the key dates of the year",
+     "h": "#dates"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Thu, Dec 3",
+    "Fri, Dec 4",
+    "Mon, Dec 7",
+    "Tue, Dec 8",
+    "Wed, Dec 9",
+    "10:00 AM",
+    "11:30 AM",
+    "2:00 PM",
+    "4:30 PM",
+    "Demo form",
+    "Is there a cost to talk with you?",
+    "Do you work for the government?",
+    "Can we talk in Spanish?",
+    "What should I have ready?",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":rb:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":rb:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":rb:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nKey dates\nFAQ\nContact\nEN\nEnglish\nES\nEspañol\nGet a quote\n\nExplained by Daniel Rivera · FL license DEMO-000000 · Se habla español\n\nWhich coverage do you want to understand?\n\nChoose one. I'll explain how it works in plain words, so you know what to ask before we talk.\n\nStart here\n\nLife insurance\nHow term, permanent and final expense differ\nACA Marketplace plans\nMarketplace plans, tax credits and the dates\n\nSee the key dates of the year\n\nLife insurance\n\nWe start with what you want to protect: a mortgage, your children's school years, final expenses or income for your family. Then I compare options from the carriers I'm appointed with, and you decide.\n\nThe carrier sets the final price and approval after its own review.\n\nTypes of life insurance\nTerm life\nCovers a set number of years, such as 10, 20 or 30. It pays if death happens during that time.\nPermanent life\nWhole life lasts your whole life if premiums are paid, and builds cash value. Universal life is more flexible: how long it lasts depends on the premiums paid and the cash value.\nFinal expense\nA smaller permanent policy meant for funeral and end-of-life costs.\nIndexed universal life (IUL)\nPermanent coverage whose cash value is credited based on a market index, with limits. Illustrations are not guaranteed.\nFrequently asked questions: Life insurance\nACA Marketplace plans\n\nDuring Open Enrollment, or after a qualifying life event, I help you compare Marketplace plans, check whether you may qualify for a premium tax credit, and enroll. I'm a licensed agent, not the government or HealthCare.gov.\n\nThe Marketplace decides eligibility and the final amount of any tax credit.\n\nHow ACA plans work\nPremium tax credit\nFinancial help that can lower your monthly premium. It depends on your household income and size, and the rules for the year.\nCost-sharing reductions\nLower deductibles and copays on Silver plans, for people who qualify.\nOpen Enrollment\nThe yearly window to enroll or change plans. It usually starts November 1.\nSpecial Enrollment\nOutside Open Enrollment, a qualifying life event, like losing coverage or moving, usually gives you 60 days.\nFrequently asked questions: ACA Marketplace plans\nKey dates\n\nThe dates that decide when you can enroll or change coverage.\n\nFrom Nov 1\nACA MARKETPLACE PLANS\nACA Open Enrollment starts. Check this year's end date on HealthCare.gov.\nTax season\nACA MARKETPLACE PLANS\nYour premium tax credit is reconciled with your real income when you file.\n60 days\nACA MARKETPLACE PLANS\nSpecial Enrollment after a qualifying life event, like losing coverage or moving.\nAny time\nLIFE INSURANCE\nLife insurance has no enrollment period: you can apply any time of the year.\n\nDates are checked each year. Last review: November 23, 2026 (demo).\n\nAbout me\n\nI'm Daniel Rivera, an independent insurance agent based in Orlando. I help individuals and families across Central Florida compare their options and understand them before they decide. I work in English and Spanish, by phone, video or in person.\n\nLicense\nFL DEMO-000000 · NPN 0000000\nLife and health agent (demo)\nCarriers I'm appointed with\nCarrier A\nCarrier B\nDemo names. A real page lists only the carriers the agent declares.\nBook a time to talk\n\nPick a day and time for a phone or video call.\n\nDemo: this calendar is not connected. No appointment is made.\n\nDay\nThu, Dec 3\nFri, Dec 4\nMon, Dec 7\nTue, Dec 8\nWed, Dec 9\nChoose a time\n10:00 AM\n11:30 AM\n2:00 PM\n4:30 PM\nDemo form\n\nDemo: this calendar is not connected. No appointment is made.\n\nWhere and when\nCounties I serve\nOrange\nOsceola\nSeminole\nLake\nPolk\nVolusia\nHours\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nHow we can meet\nIn person in Orlando\nBy phone\nBy video call\nFrequently asked questions\nIs there a cost to talk with you?\nDo you work for the government?\nCan we talk in Spanish?\nWhat should I have ready?\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/card/": {
+   "title": "Daniel Rivera · Starter demo",
+   "h1": [
+    "Daniel Rivera"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/card/"
+    },
+    {
+     "t": "Coverage",
+     "h": "#coverage"
+    },
+    {
+     "t": "Save contact",
+     "h": "#save"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Call",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "Verify license on DFS\n(opens in a new tab)",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "Save contact",
+     "h": "blob:https://mybookstead.com/b33b9a95-9fee-4ec5-a22f-743816ec2770"
+    },
+    {
+     "t": "Call\n(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "WhatsApp",
+     "h": "https://wa.me/14075550100"
+    },
+    {
+     "t": "Prefer to write? Leave your details",
+     "h": "#contact"
+    },
+    {
+     "t": "Save contact card (.vcf)",
+     "h": "blob:https://mybookstead.com/2322afaf-25f0-451e-a196-82c486a87dd0"
+    },
+    {
+     "t": "Call (407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "WhatsApp",
+     "h": "https://wa.me/14075550100"
+    },
+    {
+     "t": "Open the Florida DFS search",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Show QR code",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nSave contact\nContact\nEN\nEnglish\nES\nEspañol\nCall\nDigital business card\nSe habla español\nDaniel Rivera\n\nIndependent insurance agent · Central Florida\n\nCoverage for you and your family, explained in plain words, in English or Spanish.\n\nFL DEMO-000000 · NPN 0000000\nVerify license on DFS\n(opens in a new tab)\n\nSave contact\nCall\n(407) 555-0100\nWhatsApp\nShow QR code\n\nServes: Life insurance · Orange, Osceola, Seminole…\n\nPrefer to write? Leave your details\n\nHow I can help\nLife insurance\nWe start with what you want to protect: a mortgage, your children's school years, final expenses or income for your family. Then I compare options from the carriers I'm appointed with, and you decide.\nSave my contact\n\nKeep my number on your phone, or share this page with someone who needs help.\n\nSave contact card (.vcf)\nCall (407) 555-0100\nWhatsApp\nVerify my license\n\nEvery Florida agent's license is public. Check mine on the Department of Financial Services search.\n\nFL DEMO-000000 · NPN 0000000\n\nOpen the Florida DFS search\nScan with your phone's camera. Made in your browser.\nAbout me\n\nI'm Daniel Rivera, an independent insurance agent based in Orlando. I help individuals and families across Central Florida compare their options and understand them before they decide. I work in English and Spanish, by phone, video or in person.\n\nLicense\nFL DEMO-000000 · NPN 0000000\nLife agent (demo)\nCarriers I'm appointed with\nCarrier A\nCarrier B\nDemo names. A real page lists only the carriers the agent declares.\nWhere and when\nCounties I serve\nOrange\nOsceola\nSeminole\nLake\nPolk\nVolusia\nHours\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nHow we can meet\nIn person in Orlando\nBy phone\nBy video call\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/guides/": {
+   "title": "Guides · Daniel Rivera · Professional demo",
+   "h1": [
+    "Guides library"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "All",
+    "Life insurance",
+    "ACA Marketplace plans",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nGuides library\n\nShort guides in English and Spanish, written once and reviewed. Pick a topic.\n\nAll\nLife insurance\nACA Marketplace plans\nACA MARKETPLACE PLANS\nReport changes to the Marketplace\nRead the guide\nACA MARKETPLACE PLANS\nLost your job coverage?\nRead the guide\nLIFE INSURANCE\nNaming a beneficiary\nRead the guide\n\nSample general information for this demo. Final terms and approval depend on the insurer (for ACA, the Marketplace).\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/calculator/": {
+   "title": "Calculator · Daniel Rivera · Professional demo",
+   "h1": [
+    "How much life insurance might you need?"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Demo form"
+   ],
+   "forms": 2,
+   "inputs": [
+    {
+     "n": "calc-income",
+     "t": "text",
+     "l": "Yearly income to replace"
+    },
+    {
+     "n": "calc-years",
+     "t": "text",
+     "l": "Years of support"
+    },
+    {
+     "n": "calc-mortgage",
+     "t": "text",
+     "l": "Mortgage balance"
+    },
+    {
+     "n": "calc-debts",
+     "t": "text",
+     "l": "Other debts"
+    },
+    {
+     "n": "calc-education",
+     "t": "text",
+     "l": "Education costs"
+    },
+    {
+     "n": "calc-final",
+     "t": "text",
+     "l": "Final expenses"
+    },
+    {
+     "n": "calc-savings",
+     "t": "text",
+     "l": "Savings and investments"
+    },
+    {
+     "n": "calc-existing",
+     "t": "text",
+     "l": "Life insurance you already have"
+    },
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nHow much life insurance might you need?\n\nAn illustrative estimate that adds what your family would need and subtracts what you already have. It runs only in your browser: nothing is sent or saved.\n\nWhat your family would need\nYearly income to replace\n$\nYears of support\nyears\nMortgage balance\n$\nOther debts\n$\nEducation costs\n$\nFinal expenses\n$\nWhat you already have\nSavings and investments\n$\nLife insurance you already have\n$\n\nIllustrative estimate\n\n$727,000\n\n$797,000 in needs minus $70,000 you already have\n\nThis is an illustration, not a quote or a recommendation. A licensed agent reviews it with you, and the carrier decides coverage and price after its own review.\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/appointment/": {
+   "title": "Appointment · Daniel Rivera · Professional demo",
+   "h1": [
+    "Prepare your appointment"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Book a time to talk",
+     "h": "#booking"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Thu, Dec 3",
+    "Fri, Dec 4",
+    "Mon, Dec 7",
+    "Tue, Dec 8",
+    "Wed, Dec 9",
+    "10:00 AM",
+    "11:30 AM",
+    "2:00 PM",
+    "4:30 PM",
+    "Demo form",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nPrepare your appointment\n\nWhat to bring and a time to talk.\n\nBook a time to talk\nWhat to bring\nAll\nA photo ID\nYour ZIP code and county\nYour questions, written down\nLife insurance\nBirth dates of who you want to cover\nYour current policies, if any\nYour doctors and medications, for the health questions\nACA Marketplace plans\nExpected household income for the year\nEveryone in your household on your tax return\nAny notice about losing other coverage\nBook a time to talk\n\nPick a day and time for a phone or video call.\n\nDemo: this calendar is not connected. No appointment is made.\n\nDay\nThu, Dec 3\nFri, Dec 4\nMon, Dec 7\nTue, Dec 8\nWed, Dec 9\nChoose a time\n10:00 AM\n11:30 AM\n2:00 PM\n4:30 PM\nDemo form\n\nDemo: this calendar is not connected. No appointment is made.\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/life/": {
+   "title": "Life insurance · Daniel Rivera · Professional demo",
+   "h1": [
+    "Life insurance"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Back to all coverage",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Get a quote",
+     "h": "#contact"
+    },
+    {
+     "t": "Term vs permanent life",
+     "h": "/demo/professional/life/term-vs-permanent/"
+    },
+    {
+     "t": "How much life insurance?",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Guides library",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Prepare your appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Thu, Dec 3",
+    "Fri, Dec 4",
+    "Mon, Dec 7",
+    "Tue, Dec 8",
+    "Wed, Dec 9",
+    "10:00 AM",
+    "11:30 AM",
+    "2:00 PM",
+    "4:30 PM",
+    "Demo form",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nBack to all coverage\nLife insurance\n\nWe start with what you want to protect: a mortgage, your children's school years, final expenses or income for your family. Then I compare options from the carriers I'm appointed with, and you decide.\n\nGet a quote\nIn this section\nTerm vs permanent life\nRead →\nFinal expense coverage\nFull page in the live product\nIndexed universal life, the basics\nFull page in the live product\nTypes of life insurance\nTerm life\nCovers a set number of years, such as 10, 20 or 30. It pays if death happens during that time.\nPermanent life\nWhole life lasts your whole life if premiums are paid, and builds cash value. Universal life is more flexible: how long it lasts depends on the premiums paid and the cash value.\nFinal expense\nA smaller permanent policy meant for funeral and end-of-life costs.\nIndexed universal life (IUL)\nPermanent coverage whose cash value is credited based on a market index, with limits. Illustrations are not guaranteed.\nGood to know\n\nThe carrier sets the final price and approval after its own review.\n\nHow much life insurance?\nGuides library\nPrepare your appointment\nBook a time to talk\n\nPick a day and time for a phone or video call.\n\nDemo: this calendar is not connected. No appointment is made.\n\nDay\nThu, Dec 3\nFri, Dec 4\nMon, Dec 7\nTue, Dec 8\nWed, Dec 9\nChoose a time\n10:00 AM\n11:30 AM\n2:00 PM\n4:30 PM\nDemo form\n\nDemo: this calendar is not connected. No appointment is made.\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/aca/": {
+   "title": "ACA Marketplace plans · Daniel Rivera · Professional demo",
+   "h1": [
+    "ACA Marketplace plans"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Back to all coverage",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Get a quote",
+     "h": "#contact"
+    },
+    {
+     "t": "ACA subsidies and dates",
+     "h": "/demo/professional/aca/subsidies-and-dates/"
+    },
+    {
+     "t": "How much life insurance?",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Guides library",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Prepare your appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Thu, Dec 3",
+    "Fri, Dec 4",
+    "Mon, Dec 7",
+    "Tue, Dec 8",
+    "Wed, Dec 9",
+    "10:00 AM",
+    "11:30 AM",
+    "2:00 PM",
+    "4:30 PM",
+    "Demo form",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nBack to all coverage\nACA Marketplace plans\n\nDuring Open Enrollment, or after a qualifying life event, I help you compare Marketplace plans, check whether you may qualify for a premium tax credit, and enroll. I'm a licensed agent, not the government or HealthCare.gov.\n\nGet a quote\nIn this section\nACA subsidies and dates\nRead →\nChoosing a metal level\nFull page in the live product\nSpecial Enrollment, step by step\nFull page in the live product\nHow ACA plans work\nPremium tax credit\nFinancial help that can lower your monthly premium. It depends on your household income and size, and the rules for the year.\nCost-sharing reductions\nLower deductibles and copays on Silver plans, for people who qualify.\nOpen Enrollment\nThe yearly window to enroll or change plans. It usually starts November 1.\nSpecial Enrollment\nOutside Open Enrollment, a qualifying life event, like losing coverage or moving, usually gives you 60 days.\nGood to know\n\nThe Marketplace decides eligibility and the final amount of any tax credit.\n\nHow much life insurance?\nGuides library\nPrepare your appointment\nBook a time to talk\n\nPick a day and time for a phone or video call.\n\nDemo: this calendar is not connected. No appointment is made.\n\nDay\nThu, Dec 3\nFri, Dec 4\nMon, Dec 7\nTue, Dec 8\nWed, Dec 9\nChoose a time\n10:00 AM\n11:30 AM\n2:00 PM\n4:30 PM\nDemo form\n\nDemo: this calendar is not connected. No appointment is made.\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/legal/privacy/": {
+   "title": "Privacy notice (example)",
+   "h1": [
+    "Privacy notice (example)"
+   ],
+   "links": [
+    {
+     "t": "Back",
+     "h": "/"
+    },
+    {
+     "t": "info@mybookstead.com",
+     "h": "mailto:info@mybookstead.com"
+    },
+    {
+     "t": "How we use your email",
+     "h": "/waitlist/privacy/"
+    },
+    {
+     "t": "Who is responsible for what",
+     "h": "/security/#responsibility"
+    }
+   ],
+   "buttons": [
+    "EN\nEnglish",
+    "ES\nEspañol"
+   ],
+   "forms": 0,
+   "inputs": [],
+   "imgsNoAlt": 0,
+   "text": "Demo · example text\n\nBack\nEN\nEnglish\nES\nEspañol\nPrivacy notice (example)\n\nThis is a placeholder page for the demo. The real privacy notice will be written and approved by the lawyer before anything is sold.\n\nIt will explain what a contact form collects, how consent for calls, texts and WhatsApp is recorded, how to withdraw it, and that no third-party tracking is used.\n\nBookstead\n\nQuestions? Write to info@mybookstead.com\n\nHow we use your email\n\nNot affiliated with any government agency.\n\nBookstead is a software company. It is not an insurance agency, does not sell insurance or leads, and does not contact consumers on its own. Each agent is solely responsible for their license, appointments and certifications, the products they offer and sell, and their compliance with insurance and marketing laws. Who is responsible for what\n\nExamples are illustrative. Results depend on each agent's licensing, contracts and effort.\n\nDemo pages use fictional agents and data. We are not taking orders yet.",
+   "sw": 1280
+  },
+  "/demo/professional/life/term-vs-permanent/": {
+   "title": "Term vs permanent life insurance · Daniel Rivera · Professional demo",
+   "h1": [
+    "Term vs permanent life insurance"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Back to Life insurance",
+     "h": "/demo/professional/life/"
+    },
+    {
+     "t": "Get a quote",
+     "h": "#contact"
+    },
+    {
+     "t": "Prepare my appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nBack to Life insurance\nTerm vs permanent life insurance\n\nBoth pay a benefit to the people you choose. The difference is how long the coverage lasts and whether it builds cash value.\n\nGet a quote\nTerm life\n\nTerm life covers a set number of years, often 10, 20 or 30. If you die during the term, it pays the death benefit. If the term ends, the coverage ends, unless the policy lets you renew or convert it.\n\nFor the same amount of coverage, term usually costs less to start. People often use it for years with big responsibilities, like a mortgage or raising children.\n\nPermanent life\n\nPermanent whole life lasts your whole life if premiums are paid, and part of what you pay builds cash value. Universal life is more flexible: how long it lasts depends on the premiums paid and the cash value, and that value can go up or down.\n\nWhole life usually has fixed premiums and guaranteed cash value. Universal life allows more flexible premiums. Indexed universal life credits interest based on a market index, with limits; its illustrations are not guaranteed.\n\nQuestions that help you choose\n\nHow many years would your family need support? Is there a debt that ends at a certain date? Do you want coverage that never ends, or the lowest cost for a set time? Your agent reviews these with you, and the carrier decides the final price after its own review.\n\nSide by side\n\tTerm\tPermanent\nHow long\tA set number of years\tCan last your whole life\nCost to start\tUsually lower\tUsually higher\nCash value\tNo\tYes; in universal life it can go up or down\nOften used for\tMortgage, income, children's years\tLifelong needs and final expenses\nGood to know\nApproval and price depend on the carrier's review of your application and health.\nName and update your beneficiaries; it decides who receives the benefit.\nNext step\n\nTalk it through with a licensed agent before you decide.\n\nPrepare my appointment\n\nSample general information for this demo. Final terms and approval depend on the insurer (for ACA, the Marketplace).\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  },
+  "/demo/professional/aca/subsidies-and-dates/": {
+   "title": "ACA subsidies and dates · Daniel Rivera · Professional demo",
+   "h1": [
+    "ACA subsidies and dates"
+   ],
+   "links": [
+    {
+     "t": "Skip to content",
+     "h": "#main"
+    },
+    {
+     "t": "DR\nDaniel Rivera\nLicensed insurance agent in Florida",
+     "h": "/demo/professional/"
+    },
+    {
+     "t": "Coverage",
+     "h": "/demo/professional/#lines"
+    },
+    {
+     "t": "Guides",
+     "h": "/demo/professional/guides/"
+    },
+    {
+     "t": "Calculator",
+     "h": "/demo/professional/calculator/"
+    },
+    {
+     "t": "Appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Contact",
+     "h": "#contact"
+    },
+    {
+     "t": "Book a consultation",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Back to ACA Marketplace plans",
+     "h": "/demo/professional/aca/"
+    },
+    {
+     "t": "Get a quote",
+     "h": "#contact"
+    },
+    {
+     "t": "Prepare my appointment",
+     "h": "/demo/professional/appointment/"
+    },
+    {
+     "t": "Verify this license on the Florida DFS licensee search\n(open",
+     "h": "https://licenseesearch.fldfs.com/"
+    },
+    {
+     "t": "(407) 555-0100",
+     "h": "tel:+14075550100"
+    },
+    {
+     "t": "daniel.rivera@example.com",
+     "h": "mailto:daniel.rivera@example.com"
+    },
+    {
+     "t": "Privacy notice",
+     "h": "/legal/privacy/"
+    },
+    {
+     "t": "Page built with Bookstead (demo)",
+     "h": "/"
+    },
+    {
+     "t": "WhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Danie",
+     "h": "https://wa.me/14075550100"
+    }
+   ],
+   "buttons": [
+    "Personalize",
+    "EN\nEnglish",
+    "ES\nEspañol",
+    "",
+    "Demo form"
+   ],
+   "forms": 1,
+   "inputs": [
+    {
+     "n": "name",
+     "t": "text",
+     "l": "Full name (required)"
+    },
+    {
+     "n": "phone",
+     "t": "tel",
+     "l": "Phone"
+    },
+    {
+     "n": "email",
+     "t": "email",
+     "l": "Email"
+    },
+    {
+     "n": "line",
+     "t": "select-one",
+     "l": "What can I help you with? (required)"
+    },
+    {
+     "n": "message",
+     "t": "textarea",
+     "l": "Anything else? (optional)"
+    },
+    {
+     "n": ":r3:-call",
+     "t": "checkbox",
+     "l": "Phone call"
+    },
+    {
+     "n": ":r3:-text",
+     "t": "checkbox",
+     "l": "Text message (message and data rates may apply; reply STOP to opt out)"
+    },
+    {
+     "n": ":r3:-whatsapp",
+     "t": "checkbox",
+     "l": "WhatsApp"
+    }
+   ],
+   "imgsNoAlt": 0,
+   "text": "Skip to content\nDemo of the Professional plan, which isn't for sale yet. It has no date or price.\nDemo: fictional agent. This page doesn't sell insurance or collect data.\nPersonalize\nDR\nDaniel Rivera\nLicensed insurance agent in Florida\nCoverage\nGuides\nCalculator\nAppointment\nContact\nEN\nEnglish\nES\nEspañol\nBook a consultation\nBack to ACA Marketplace plans\nACA subsidies and dates\n\nMarketplace plans can come with financial help. Here is what it is, who it depends on, and the dates that matter.\n\nGet a quote\nThe premium tax credit\n\nThe premium tax credit lowers what you pay each month for a Marketplace plan. How much you get depends on your expected household income, the size of your household, where you live and the rules for that year.\n\nYou can use it in advance to lower your monthly premium. When you file taxes, it is reconciled with your real income for the year, so report income and household changes during the year.\n\nCost-sharing reductions\n\nIf your income qualifies, Silver plans can come with lower deductibles, copays and coinsurance. This extra help is only available on Silver plans.\n\nThe dates\n\nOpen Enrollment is the yearly window to enroll or change plans. It usually starts November 1; check the end date for this year on HealthCare.gov, since it can change.\n\nOutside Open Enrollment, a qualifying life event, like losing other coverage, moving, getting married or having a baby, usually gives you 60 days to enroll.\n\nTwo kinds of help\n\tPremium tax credit\tCost-sharing reductions\nWhat it lowers\tYour monthly premium\tDeductibles, copays and coinsurance\nWhich plans\tAny metal level\tSilver plans only\nAt tax time\tReconciled with your real income\tNot reconciled\nGood to know\nI'm a licensed agent, not the government or HealthCare.gov. The Marketplace decides eligibility and amounts.\nEnrolling with a licensed agent doesn't change the price of the plan.\nNext step\n\nTalk it through with a licensed agent before you decide.\n\nPrepare my appointment\n\nSample general information for this demo. Final terms and approval depend on the insurer (for ACA, the Marketplace).\n\nTell me what you need\n\nLeave your details and I'll contact you the way you choose.\n\nDemo: this form is not connected\n\nNothing you type here is sent or saved.\n\nFull name (required)\nPhone\nEmail\nWhat can I help you with? (required)\nChoose one\nLife insurance\nACA Marketplace plans\nNot sure yet\nAnything else? (optional)\n\nPlease don't include your Social Security number or health details.\n\nHow may I contact you? (required)\n\nCheck each way you agree to be contacted by Daniel Rivera, a licensed insurance agent, about the coverage you asked for.\n\nPhone call\nText message (message and data rates may apply; reply STOP to opt out)\nWhatsApp\n\nConsent is not a condition of buying anything. You can withdraw it at any time.\n\nDemo form\n\nDaniel Rivera\n\nLicensed insurance agent in Florida\n\nLicense FL DEMO-000000 · NPN 0000000\n\nVerify this license on the Florida DFS licensee search\n(opens in a new tab)\n\n(407) 555-0100\n\ndaniel.rivera@example.com\n\nMonday to Friday, 9:00 am to 6:00 pm. Saturdays by appointment.\n\nNot affiliated with the U.S. government or HealthCare.gov.\n\nPrivacy notice\nPage built with Bookstead (demo)\n\nThis is a demo page with a fictional agent, license and carriers. It is not an offer of insurance.\n\nWhatsApp\n: Message Daniel on WhatsApp. Opens WhatsApp. Daniel answers personally.",
+   "sw": 1280
+  }
+ },
+ "errs": [],
+ "log": []
+}

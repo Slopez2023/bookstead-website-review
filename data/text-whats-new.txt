@@ -1,0 +1,56 @@
+What's new
+
+Dated notes on the real progress of the product. It is in development: nothing is for sale yet.
+
+November 23, 2026
+design
+
+Sales site redesign: live office and demo office
+
+The sales site now shows the product working, with a demo office you can click through.
+
+November 23, 2026
+templates
+
+Agent templates with a Personalize panel
+
+Starter and Essential, in English and Spanish. 54 combinations per template tested for contrast at phone and desktop sizes.
+
+November 23, 2026
+security
+
+Security model written down
+
+One office per agent, provider keys encrypted per office and shown only as loaded, access log and daily backups.
+
+November 25, 2026
+product
+
+New name: Bookstead
+
+The product is now called Bookstead, with a provisional logo while the final one is prepared. Same product, same rules.
+
+November 23, 2026
+product
+
+Addresses decided
+
+Agent pages on their own domain, separate from sign-in and the office.
+
+November 21, 2026
+review
+
+Full review of the client and agent flows
+
+From the first visit to the policy, and from purchase to an agent leaving with their data.
+
+November 18, 2026
+office
+
+Office pilot with fictional data
+
+Separate offices, suspension, export, backup and restore, tested with fictional offices.
+
+I want to be among the first
+
+Only licensed agents

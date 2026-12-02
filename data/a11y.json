@@ -1,0 +1,750 @@
+{
+ "en:/": {
+  "v": [],
+  "perf": {
+   "dcl": 372,
+   "load": 374,
+   "lcp": null,
+   "kb": 1645,
+   "lang": "en",
+   "title": "Bookstead: your agency, running",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/office/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"mt-6 flex items-start gap-3 rounded-xl border border-s-line bg-s-paper p-4 text-sm text-s-ink-soft\" data-testid=\"situation-sob"
+   }
+  ],
+  "perf": {
+   "dcl": 387,
+   "load": 387,
+   "lcp": null,
+   "kb": 316,
+   "lang": "en",
+   "title": "Try the office · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/templates/": {
+  "v": [
+   {
+    "id": "landmark-unique",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<section aria-labelledby=\"compare-title\" class=\"border-y border-s-line bg-s-mist py-12 md:py-16\">"
+   }
+  ],
+  "perf": {
+   "dcl": 391,
+   "load": 391,
+   "lcp": null,
+   "kb": 422,
+   "lang": "en",
+   "title": "Templates · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/security/": {
+  "v": [],
+  "perf": {
+   "dcl": 367,
+   "load": 367,
+   "lcp": null,
+   "kb": 307,
+   "lang": "en",
+   "title": "Security · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/founders/": {
+  "v": [],
+  "perf": {
+   "dcl": 409,
+   "load": 409,
+   "lcp": null,
+   "kb": 307,
+   "lang": "en",
+   "title": "Founding agents · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/whats-new/": {
+  "v": [],
+  "perf": {
+   "dcl": 408,
+   "load": 408,
+   "lcp": null,
+   "kb": 307,
+   "lang": "en",
+   "title": "What's new · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/waitlist/": {
+  "v": [],
+  "perf": {
+   "dcl": 399,
+   "load": 399,
+   "lcp": null,
+   "kb": 307,
+   "lang": "en",
+   "title": "Launch planned for January 2027 · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside aria-labelledby=\"advice-title\" class=\"border-t-4 border-[color:var(--primary)] bg-t-surface text-t-text\" data-testid=\"advice-panel\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 308,
+   "load": 308,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/waitlist/privacy/": {
+  "v": [],
+  "perf": {
+   "dcl": 428,
+   "load": 428,
+   "lcp": null,
+   "kb": 307,
+   "lang": "en",
+   "title": "How we use your email · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/demo/essential/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 371,
+   "load": 371,
+   "lcp": null,
+   "kb": 205,
+   "lang": "en",
+   "title": "Daniel Rivera · Essential demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/card/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 306,
+   "load": 306,
+   "lcp": null,
+   "kb": 191,
+   "lang": "en",
+   "title": "Daniel Rivera · Starter demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/guides/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 278,
+   "load": 279,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Guides · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/calculator/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border-t-4 border-[color:var(--primary)] bg-t-surface p-6 lg:sticky lg:top-28\" aria-live=\"polite\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 286,
+   "load": 287,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Calculator · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/appointment/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 370,
+   "load": 370,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Appointment · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/life/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border border-t-border bg-t-surface p-6\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 443,
+   "load": 444,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Life insurance · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/aca/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border border-t-border bg-t-surface p-6\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 331,
+   "load": 331,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "ACA Marketplace plans · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/legal/privacy/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<p class=\"bg-[#FFE58A] px-4 py-1.5 text-center text-sm font-bold text-[#2B2100]\">Demo · example text</p>"
+   }
+  ],
+  "perf": {
+   "dcl": 311,
+   "load": 312,
+   "lcp": null,
+   "kb": 275,
+   "lang": "en",
+   "title": "Privacy notice (example)",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/life/term-vs-permanent/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"space-y-6 self-start md:sticky md:top-28\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 368,
+   "load": 369,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "Term vs permanent life insurance · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "en:/demo/professional/aca/subsidies-and-dates/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"space-y-6 self-start md:sticky md:top-28\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 335,
+   "load": 335,
+   "lcp": null,
+   "kb": 219,
+   "lang": "en",
+   "title": "ACA subsidies and dates · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/": {
+  "v": [],
+  "perf": {
+   "dcl": 358,
+   "load": 359,
+   "lcp": null,
+   "kb": 1674,
+   "lang": "es",
+   "title": "Bookstead: tu agencia, funcionando",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/office/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"mt-6 flex items-start gap-3 rounded-xl border border-s-line bg-s-paper p-4 text-sm text-s-ink-soft\" data-testid=\"situation-sob"
+   }
+  ],
+  "perf": {
+   "dcl": 247,
+   "load": 248,
+   "lcp": null,
+   "kb": 325,
+   "lang": "es",
+   "title": "Prueba la oficina · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/templates/": {
+  "v": [
+   {
+    "id": "landmark-unique",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<section aria-labelledby=\"compare-title\" class=\"border-y border-s-line bg-s-mist py-12 md:py-16\">"
+   }
+  ],
+  "perf": {
+   "dcl": 276,
+   "load": 277,
+   "lcp": null,
+   "kb": 543,
+   "lang": "es",
+   "title": "Plantillas · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/security/": {
+  "v": [],
+  "perf": {
+   "dcl": 443,
+   "load": 443,
+   "lcp": null,
+   "kb": 307,
+   "lang": "es",
+   "title": "Seguridad · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/founders/": {
+  "v": [],
+  "perf": {
+   "dcl": 465,
+   "load": 466,
+   "lcp": null,
+   "kb": 307,
+   "lang": "es",
+   "title": "Agentes fundadores · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/whats-new/": {
+  "v": [],
+  "perf": {
+   "dcl": 508,
+   "load": 509,
+   "lcp": null,
+   "kb": 307,
+   "lang": "es",
+   "title": "Novedades · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/waitlist/": {
+  "v": [],
+  "perf": {
+   "dcl": 276,
+   "load": 277,
+   "lcp": null,
+   "kb": 307,
+   "lang": "es",
+   "title": "Lanzamiento previsto: enero de 2027 · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside aria-labelledby=\"advice-title\" class=\"border-t-4 border-[color:var(--primary)] bg-t-surface text-t-text\" data-testid=\"advice-panel\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 308,
+   "load": 308,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/waitlist/privacy/": {
+  "v": [],
+  "perf": {
+   "dcl": 384,
+   "load": 384,
+   "lcp": null,
+   "kb": 307,
+   "lang": "es",
+   "title": "Cómo usamos tu correo · Bookstead",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/demo/essential/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 271,
+   "load": 272,
+   "lcp": null,
+   "kb": 204,
+   "lang": "es",
+   "title": "Daniel Rivera · Essential demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/card/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 428,
+   "load": 428,
+   "lcp": null,
+   "kb": 191,
+   "lang": "es",
+   "title": "Daniel Rivera · Starter demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/guides/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 400,
+   "load": 400,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Guías · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/calculator/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border-t-4 border-[color:var(--primary)] bg-t-surface p-6 lg:sticky lg:top-28\" aria-live=\"polite\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 387,
+   "load": 387,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Calculadora · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/appointment/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 317,
+   "load": 318,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Cita · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/life/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border border-t-border bg-t-surface p-6\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 307,
+   "load": 308,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Seguro de vida · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/aca/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"self-start border border-t-border bg-t-surface p-6\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 342,
+   "load": 342,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Planes del Mercado (ACA) · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/legal/privacy/": {
+  "v": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<p class=\"bg-[#FFE58A] px-4 py-1.5 text-center text-sm font-bold text-[#2B2100]\">Demo · texto de ejemplo</p>"
+   }
+  ],
+  "perf": {
+   "dcl": 464,
+   "load": 464,
+   "lcp": null,
+   "kb": 275,
+   "lang": "es",
+   "title": "Aviso de privacidad (ejemplo)",
+   "desc": "Bookstead: a page and office service for independent insurance agents. Launch pl",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/life/term-vs-permanent/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"space-y-6 self-start md:sticky md:top-28\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 391,
+   "load": 392,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Vida a término frente a vida permanente · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ },
+ "es:/demo/professional/aca/subsidies-and-dates/": {
+  "v": [
+   {
+    "id": "landmark-complementary-is-top-level",
+    "impact": "moderate",
+    "n": 1,
+    "sample": "<aside class=\"space-y-6 self-start md:sticky md:top-28\">"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 2,
+    "sample": "<span class=\"hidden font-semibold sm:inline\">WhatsApp</span>"
+   }
+  ],
+  "perf": {
+   "dcl": 361,
+   "load": 361,
+   "lcp": null,
+   "kb": 219,
+   "lang": "es",
+   "title": "Subsidios y fechas de ACA · Daniel Rivera · Professional demo",
+   "desc": "Demonstration page with a fictional agent. It doesn't sell insurance or collect ",
+   "h1s": 1
+  }
+ }
+}

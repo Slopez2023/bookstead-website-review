@@ -1,0 +1,1799 @@
+{
+ "es": {
+  "/": {
+   "enLines": 198,
+   "esLines": 198,
+   "enTitle": "Bookstead: your agency, running",
+   "esTitle": "Bookstead: tu agencia, funcionando",
+   "enH1": "Your web page and your insurance office, connected.",
+   "esH1": "Tu página web y tu oficina de seguros, conectadas.",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "POST /contact · lang=es",
+    "consent: call ✓ text ✗ whatsapp ✓",
+    "office: dr-0001 · owner only",
+    "pipeline: aca → contacted",
+    "contact.json · demo"
+   ]
+  },
+  "/office/": {
+   "enLines": 136,
+   "esLines": 136,
+   "enTitle": "Try the office · Bookstead",
+   "esTitle": "Prueba la oficina · Bookstead",
+   "enH1": "Try the office. click anything",
+   "esH1": "Prueba la oficina. toca lo que quieras",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "danielrivera · office"
+   ]
+  },
+  "/templates/": {
+   "enLines": 77,
+   "esLines": 77,
+   "enTitle": "Templates · Bookstead",
+   "esTitle": "Plantillas · Bookstead",
+   "enH1": "Two templates, two jobs",
+   "esH1": "Dos plantillas, dos trabajos",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": []
+  },
+  "/security/": {
+   "enLines": 124,
+   "esLines": 124,
+   "enTitle": "Security · Bookstead",
+   "esTitle": "Seguridad · Bookstead",
+   "enH1": "Security you can read.",
+   "esH1": "Seguridad que puedes leer.",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "sign_in: own account",
+    "isolation: per office · every request",
+    "provider_keys: encrypted per office · write-only",
+    "access_log: every access recorded",
+    "backups: daily · per office",
+    "agent-office.config.yaml"
+   ]
+  },
+  "/founders/": {
+   "enLines": 56,
+   "esLines": 56,
+   "enTitle": "Founding agents · Bookstead",
+   "esTitle": "Agentes fundadores · Bookstead",
+   "enH1": "Ten founding places",
+   "esH1": "Diez plazas de fundador",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "founding_places"
+   ]
+  },
+  "/whats-new/": {
+   "enLines": 52,
+   "esLines": 52,
+   "enTitle": "What's new · Bookstead",
+   "esTitle": "Novedades · Bookstead",
+   "enH1": "What's new",
+   "esH1": "Qué hay de nuevo",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": []
+  },
+  "/waitlist/": {
+   "enLines": 28,
+   "esLines": 28,
+   "enTitle": "Launch planned for January 2027 · Bookstead",
+   "esTitle": "Lanzamiento previsto: enero de 2027 · Bookstead",
+   "enH1": "Launch planned for January 2027",
+   "esH1": "Lanzamiento previsto: enero de 2027",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Leave empty"
+   ]
+  },
+  "/demo/professional/": {
+   "enLines": 144,
+   "esLines": 144,
+   "enTitle": "Daniel Rivera · Professional demo",
+   "esTitle": "Daniel Rivera · Professional demo",
+   "enH1": "A plan for your family's coverage, step by step.",
+   "esH1": "Un plan para la cobertura de su familia, paso a paso.",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/waitlist/privacy/": {
+   "enLines": 23,
+   "esLines": 23,
+   "enTitle": "How we use your email · Bookstead",
+   "esTitle": "Cómo usamos tu correo · Bookstead",
+   "enH1": "How we use your email",
+   "esH1": "Cómo usamos tu correo",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": []
+  },
+  "/demo/essential/": {
+   "enLines": 144,
+   "esLines": 144,
+   "enTitle": "Daniel Rivera · Essential demo",
+   "esTitle": "Daniel Rivera · Essential demo",
+   "enH1": "Which coverage do you want to understand?",
+   "esH1": "¿Qué cobertura quiere entender?",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/card/": {
+   "enLines": 99,
+   "esLines": 99,
+   "enTitle": "Daniel Rivera · Starter demo",
+   "esTitle": "Daniel Rivera · Starter demo",
+   "enH1": "Daniel Rivera",
+   "esH1": "Daniel Rivera",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/guides/": {
+   "enLines": 67,
+   "esLines": 67,
+   "enTitle": "Guides · Daniel Rivera · Professional demo",
+   "esTitle": "Guías · Daniel Rivera · Professional demo",
+   "enH1": "Guides library",
+   "esH1": "Biblioteca de guías",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/calculator/": {
+   "enLines": 69,
+   "esLines": 69,
+   "enTitle": "Calculator · Daniel Rivera · Professional demo",
+   "esTitle": "Calculadora · Daniel Rivera · Professional demo",
+   "enH1": "How much life insurance might you need?",
+   "esH1": "¿Cuánto seguro de vida podría necesitar?",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/appointment/": {
+   "enLines": 84,
+   "esLines": 84,
+   "enTitle": "Appointment · Daniel Rivera · Professional demo",
+   "esTitle": "Cita · Daniel Rivera · Professional demo",
+   "enH1": "Prepare your appointment",
+   "esH1": "Prepare su cita",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/life/": {
+   "enLines": 93,
+   "esLines": 93,
+   "enTitle": "Life insurance · Daniel Rivera · Professional demo",
+   "esTitle": "Seguro de vida · Daniel Rivera · Professional demo",
+   "enH1": "Life insurance",
+   "esH1": "Seguro de vida",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/aca/": {
+   "enLines": 93,
+   "esLines": 93,
+   "enTitle": "ACA Marketplace plans · Daniel Rivera · Professional demo",
+   "esTitle": "Planes del Mercado (ACA) · Daniel Rivera · Professional demo",
+   "enH1": "ACA Marketplace plans",
+   "esH1": "Planes del Mercado (ACA)",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/legal/privacy/": {
+   "enLines": 16,
+   "esLines": 16,
+   "enTitle": "Privacy notice (example)",
+   "esTitle": "Aviso de privacidad (ejemplo)",
+   "enH1": "Privacy notice (example)",
+   "esH1": "Aviso de privacidad (ejemplo)",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": []
+  },
+  "/demo/professional/life/term-vs-permanent/": {
+   "enLines": 77,
+   "esLines": 77,
+   "enTitle": "Term vs permanent life insurance · Daniel Rivera · Professional demo",
+   "esTitle": "Vida a término frente a vida permanente · Daniel Rivera · Professional demo",
+   "enH1": "Term vs permanent life insurance",
+   "esH1": "Vida a término frente a vida permanente",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  },
+  "/demo/professional/aca/subsidies-and-dates/": {
+   "enLines": 76,
+   "esLines": 76,
+   "enTitle": "ACA subsidies and dates · Daniel Rivera · Professional demo",
+   "esTitle": "Subsidios y fechas de ACA · Daniel Rivera · Professional demo",
+   "enH1": "ACA subsidies and dates",
+   "esH1": "Subsidios y fechas de ACA",
+   "esLang": "es",
+   "esDescSameAsEn": true,
+   "identicalLines": [
+    "Daniel Rivera",
+    "Daniel Rivera"
+   ]
+  }
+ },
+ "persistence": {
+  "afterNavLinkFromEsHome": {
+   "url": "https://mybookstead.com/security/?lang=es",
+   "lang": "es",
+   "h1": "Seguridad que puedes leer."
+  },
+  "freshLoadNoParam": {
+   "url": "https://mybookstead.com/security/",
+   "lang": "en"
+  },
+  "afterToggleOnHome": {
+   "url": "https://mybookstead.com/?lang=es",
+   "lang": "es"
+  },
+  "afterToggleThenNav": {
+   "url": "https://mybookstead.com/templates/?lang=es",
+   "lang": "es"
+  },
+  "afterBack": {
+   "url": "https://mybookstead.com/?lang=es",
+   "lang": "es"
+  }
+ },
+ "anchors": [
+  {
+   "from": "/",
+   "href": "#main",
+   "target": "/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/",
+   "href": "#plans",
+   "target": "/",
+   "id": "plans",
+   "exists": true
+  },
+  {
+   "from": "/",
+   "href": "/#numbers",
+   "target": "/",
+   "id": "numbers",
+   "exists": true
+  },
+  {
+   "from": "/",
+   "href": "/security/#responsibility",
+   "target": "/security/",
+   "id": "responsibility",
+   "exists": true
+  },
+  {
+   "from": "/office/",
+   "href": "#main",
+   "target": "/office/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/office/",
+   "href": "#tour-title",
+   "target": "/office/",
+   "id": "tour-title",
+   "exists": true
+  },
+  {
+   "from": "/templates/",
+   "href": "#main",
+   "target": "/templates/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/security/",
+   "href": "#main",
+   "target": "/security/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/founders/",
+   "href": "#main",
+   "target": "/founders/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/whats-new/",
+   "href": "#main",
+   "target": "/whats-new/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/waitlist/",
+   "href": "#main",
+   "target": "/waitlist/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/waitlist/",
+   "href": "/founders/#founder-rules",
+   "target": "/founders/",
+   "id": "founder-rules",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/",
+   "href": "#main",
+   "target": "/demo/professional/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/",
+   "href": "#lines",
+   "target": "/demo/professional/",
+   "id": "lines",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/",
+   "href": "#contact",
+   "target": "/demo/professional/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/waitlist/privacy/",
+   "href": "#main",
+   "target": "/waitlist/privacy/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#main",
+   "target": "/demo/essential/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#hero-q",
+   "target": "/demo/essential/",
+   "id": "hero-q",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#dates",
+   "target": "/demo/essential/",
+   "id": "dates",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#faq",
+   "target": "/demo/essential/",
+   "id": "faq",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#contact",
+   "target": "/demo/essential/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#line-life",
+   "target": "/demo/essential/",
+   "id": "line-life",
+   "exists": true
+  },
+  {
+   "from": "/demo/essential/",
+   "href": "#line-aca",
+   "target": "/demo/essential/",
+   "id": "line-aca",
+   "exists": true
+  },
+  {
+   "from": "/demo/card/",
+   "href": "#main",
+   "target": "/demo/card/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/card/",
+   "href": "#coverage",
+   "target": "/demo/card/",
+   "id": "coverage",
+   "exists": true
+  },
+  {
+   "from": "/demo/card/",
+   "href": "#save",
+   "target": "/demo/card/",
+   "id": "save",
+   "exists": true
+  },
+  {
+   "from": "/demo/card/",
+   "href": "#contact",
+   "target": "/demo/card/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/guides/",
+   "href": "#main",
+   "target": "/demo/professional/guides/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/guides/",
+   "href": "#contact",
+   "target": "/demo/professional/guides/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/calculator/",
+   "href": "#main",
+   "target": "/demo/professional/calculator/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/calculator/",
+   "href": "#contact",
+   "target": "/demo/professional/calculator/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/appointment/",
+   "href": "#main",
+   "target": "/demo/professional/appointment/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/appointment/",
+   "href": "#contact",
+   "target": "/demo/professional/appointment/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/appointment/",
+   "href": "#booking",
+   "target": "/demo/professional/appointment/",
+   "id": "booking",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/life/",
+   "href": "#main",
+   "target": "/demo/professional/life/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/life/",
+   "href": "#contact",
+   "target": "/demo/professional/life/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/aca/",
+   "href": "#main",
+   "target": "/demo/professional/aca/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/aca/",
+   "href": "#contact",
+   "target": "/demo/professional/aca/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/life/term-vs-permanent/",
+   "href": "#main",
+   "target": "/demo/professional/life/term-vs-permanent/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/life/term-vs-permanent/",
+   "href": "#contact",
+   "target": "/demo/professional/life/term-vs-permanent/",
+   "id": "contact",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/aca/subsidies-and-dates/",
+   "href": "#main",
+   "target": "/demo/professional/aca/subsidies-and-dates/",
+   "id": "main",
+   "exists": true
+  },
+  {
+   "from": "/demo/professional/aca/subsidies-and-dates/",
+   "href": "#contact",
+   "target": "/demo/professional/aca/subsidies-and-dates/",
+   "id": "contact",
+   "exists": true
+  }
+ ],
+ "typography": {
+  "home-desktop": {
+   "words": 1988,
+   "families": {
+    "Public Sans Variable": 1664,
+    "JetBrains Mono Variable": 175,
+    "Archivo Variable": 149
+   },
+   "sizes": {
+    "12": 116,
+    "14": 513,
+    "16": 949,
+    "18": 215,
+    "20": 68,
+    "24": 5,
+    "30": 4,
+    "36": 50,
+    "48": 10,
+    "15.2": 6,
+    "57.6": 9,
+    "11.2": 2,
+    "12.5": 41
+   },
+   "weights": {
+    "400": 1515,
+    "500": 6,
+    "600": 233,
+    "700": 234
+   },
+   "h1": {
+    "size": "57.6px",
+    "lh": "57.6px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "36px",
+    "lh": "40px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "body": {
+    "size": "20px",
+    "lh": "28px"
+   },
+   "pairsTotal": 53,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(241, 239, 233) 48px",
+     "ratio": 4.61,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 5,
+     "sample": "02"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(255, 255, 255) 14px",
+     "ratio": 5.3,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 3,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 4,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(114, 227, 174) on rgb(27, 52, 96) 12px",
+     "ratio": 7.8,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "3"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 18px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Type what you pay each month today for e"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 16px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 5,
+     "sample": "( $ per month )"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 14px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 7,
+     "sample": "Your page in English and Spanish, hosted"
+    }
+   ]
+  },
+  "home-phone": {
+   "words": 1988,
+   "families": {
+    "Public Sans Variable": 1664,
+    "JetBrains Mono Variable": 175,
+    "Archivo Variable": 149
+   },
+   "sizes": {
+    "12": 85,
+    "14": 513,
+    "16": 949,
+    "18": 240,
+    "20": 43,
+    "24": 5,
+    "30": 54,
+    "36": 5,
+    "48": 5,
+    "15.2": 6,
+    "38.4": 9,
+    "11.2": 6,
+    "11.5": 27,
+    "12.5": 41
+   },
+   "weights": {
+    "400": 1515,
+    "500": 6,
+    "600": 233,
+    "700": 234
+   },
+   "h1": {
+    "size": "38.4px",
+    "lh": "39.936px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "30px",
+    "lh": "36px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "body": {
+    "size": "18px",
+    "lh": "29.25px"
+   },
+   "pairsTotal": 47,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(241, 239, 233) 48px",
+     "ratio": 4.61,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 5,
+     "sample": "02"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(255, 255, 255) 14px",
+     "ratio": 5.3,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 3,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 4,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 18px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Type what you pay each month today for e"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 16px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 5,
+     "sample": "( $ per month )"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 14px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 7,
+     "sample": "Your page in English and Spanish, hosted"
+    },
+    {
+     "pair": "rgb(31, 85, 70) on rgb(255, 255, 255) 14px",
+     "ratio": 8.59,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "What you pay your agency: use the commis"
+    },
+    {
+     "pair": "rgb(31, 85, 70) on rgb(255, 255, 255) 16px",
+     "ratio": 8.59,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 10,
+     "sample": "Included"
+    }
+   ]
+  },
+  "security-desktop": {
+   "words": 1118,
+   "families": {
+    "Public Sans Variable": 840,
+    "JetBrains Mono Variable": 198,
+    "Archivo Variable": 80
+   },
+   "sizes": {
+    "12": 57,
+    "14": 296,
+    "16": 599,
+    "18": 96,
+    "20": 20,
+    "30": 20,
+    "36": 18,
+    "60": 5,
+    "96": 1,
+    "15.2": 6
+   },
+   "weights": {
+    "400": 911,
+    "500": 6,
+    "600": 88,
+    "700": 113
+   },
+   "h1": {
+    "size": "60px",
+    "lh": "60px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "30px",
+    "lh": "36px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "body": {
+    "size": "18px",
+    "lh": "28px"
+   },
+   "pairsTotal": 44,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 14px",
+     "ratio": 5.08,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 5,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(127, 147, 179) on rgb(11, 26, 51) 14px",
+     "ratio": 5.56,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 8,
+     "sample": "2"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(31, 85, 70) on rgb(230, 240, 235) 18px",
+     "ratio": 7.37,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "With your own office"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 14px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "Every agency and every contract is diffe"
+    },
+    {
+     "pair": "rgb(156, 196, 255) on rgb(18, 38, 74) 14px",
+     "ratio": 8.38,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 6,
+     "sample": "sign_in"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 18px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 2,
+     "sample": "The same rules are in our Terms of Servi"
+    }
+   ]
+  },
+  "templates-desktop": {
+   "words": 1485,
+   "families": {
+    "Public Sans Variable": 1383,
+    "JetBrains Mono Variable": 57,
+    "Archivo Variable": 45
+   },
+   "sizes": {
+    "12": 22,
+    "14": 375,
+    "16": 911,
+    "18": 126,
+    "20": 14,
+    "24": 9,
+    "30": 17,
+    "48": 5,
+    "15.2": 6
+   },
+   "weights": {
+    "400": 1257,
+    "500": 6,
+    "600": 83,
+    "700": 139
+   },
+   "h1": {
+    "size": "48px",
+    "lh": "48px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "30px",
+    "lh": "36px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "body": {
+    "size": "18px",
+    "lh": "28px"
+   },
+   "pairsTotal": 28,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 48px",
+     "ratio": 5.08,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 1,
+     "sample": "two jobs"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(255, 255, 255) 14px",
+     "ratio": 5.3,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 8,
+     "sample": "01 · A short page: get found, with your "
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 3,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 18px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Same data, same fixed block of notices, "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 16px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 2,
+     "sample": "Your page on your own .com. You register"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 12px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "Only licensed agents"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(255, 255, 255) 14px",
+     "ratio": 8.98,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 14,
+     "sample": "Health (ACA): from Essential"
+    }
+   ]
+  },
+  "office-desktop": {
+   "words": 898,
+   "families": {
+    "Public Sans Variable": 698,
+    "JetBrains Mono Variable": 95,
+    "Archivo Variable": 105
+   },
+   "sizes": {
+    "12": 98,
+    "14": 242,
+    "16": 351,
+    "18": 89,
+    "20": 60,
+    "24": 14,
+    "30": 9,
+    "36": 18,
+    "48": 6,
+    "15.2": 6,
+    "11.2": 5
+   },
+   "weights": {
+    "400": 605,
+    "500": 6,
+    "600": 123,
+    "700": 164
+   },
+   "h1": {
+    "size": "48px",
+    "lh": "48px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "36px",
+    "lh": "40px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": {
+    "size": "24px",
+    "lh": "32px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "body": {
+    "size": "18px",
+    "lh": "28px"
+   },
+   "pairsTotal": 44,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(241, 239, 233) 12px",
+     "ratio": 4.61,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "TAILORED WALKTHROUGH"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 48px",
+     "ratio": 5.08,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 1,
+     "sample": "click anything"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 12px",
+     "ratio": 5.08,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 4,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(31, 85, 70) on rgb(230, 240, 235) 12px",
+     "ratio": 7.37,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 9,
+     "sample": "Call"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 12px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 10,
+     "sample": "Text"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(241, 239, 233) 18px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Choose the scenario closest to where you"
+    }
+   ]
+  },
+  "founders-desktop": {
+   "words": 366,
+   "families": {
+    "Public Sans Variable": 322,
+    "JetBrains Mono Variable": 30,
+    "Archivo Variable": 14
+   },
+   "sizes": {
+    "12": 15,
+    "14": 123,
+    "16": 194,
+    "18": 13,
+    "24": 11,
+    "48": 4,
+    "15.2": 6
+   },
+   "weights": {
+    "400": 279,
+    "500": 6,
+    "600": 39,
+    "700": 42
+   },
+   "h1": {
+    "size": "48px",
+    "lh": "48px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": {
+    "size": "24px",
+    "lh": "32px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h3": null,
+   "body": null,
+   "pairsTotal": 18,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 48px",
+     "ratio": 5.08,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 1,
+     "sample": "places"
+    },
+    {
+     "pair": "rgb(30, 122, 82) on rgb(251, 250, 247) 14px",
+     "ratio": 5.08,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 13,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 18px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "We are opening Bookstead with 10 foundin"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 12px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "Only licensed agents"
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(255, 255, 255) 14px",
+     "ratio": 8.98,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 4,
+     "sample": "Bookstead is a software company. It is n"
+    },
+    {
+     "pair": "rgb(43, 33, 0) on rgb(245, 194, 107) 12px",
+     "ratio": 9.7,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "Launch planned for January 2027 · we are"
+    }
+   ]
+  },
+  "waitlist-desktop": {
+   "words": 272,
+   "families": {
+    "Public Sans Variable": 255,
+    "JetBrains Mono Variable": 12,
+    "Archivo Variable": 5
+   },
+   "sizes": {
+    "12": 12,
+    "14": 173,
+    "16": 41,
+    "18": 35,
+    "48": 5,
+    "15.2": 6
+   },
+   "weights": {
+    "400": 204,
+    "500": 6,
+    "600": 42,
+    "700": 20
+   },
+   "h1": {
+    "size": "48px",
+    "lh": "48px",
+    "weight": "700",
+    "family": "Archivo Variable"
+   },
+   "h2": null,
+   "h3": null,
+   "body": {
+    "size": "18px",
+    "lh": "29.25px"
+   },
+   "pairsTotal": 13,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 14px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first"
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(44, 110, 90) 16px",
+     "ratio": 6.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 1,
+     "sample": "I want to be among the first "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(251, 250, 247) 18px",
+     "ratio": 8.6,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "We are not taking orders yet. If you're "
+    },
+    {
+     "pair": "rgb(58, 74, 99) on rgb(255, 255, 255) 14px",
+     "ratio": 8.98,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 6,
+     "sample": "Signing up is free and doesn't commit yo"
+    },
+    {
+     "pair": "rgb(43, 33, 0) on rgb(245, 194, 107) 12px",
+     "ratio": 9.7,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "Launch planned for January 2027 · we are"
+    },
+    {
+     "pair": "rgb(201, 213, 232) on rgb(11, 26, 51) 15px",
+     "ratio": 11.71,
+     "need": 4.5,
+     "fs": 15.2,
+     "onImage": false,
+     "count": 5,
+     "sample": "Office"
+    },
+    {
+     "pair": "rgb(14, 31, 59) on rgb(251, 250, 247) 16px",
+     "ratio": 15.74,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 1,
+     "sample": "Skip to content"
+    },
+    {
+     "pair": "rgb(14, 31, 59) on rgb(251, 250, 247) 48px",
+     "ratio": 15.74,
+     "need": 3,
+     "fs": 48,
+     "onImage": false,
+     "count": 1,
+     "sample": "Launch planned for January 2027"
+    }
+   ]
+  },
+  "demo-professional-desktop": {
+   "words": 839,
+   "families": {
+    "Libre Franklin Variable": 731,
+    "Source Serif 4 Variable": 108
+   },
+   "sizes": {
+    "12": 5,
+    "14": 227,
+    "16": 307,
+    "18": 197,
+    "20": 39,
+    "24": 22,
+    "36": 28,
+    "56": 9,
+    "15.2": 5
+   },
+   "weights": {
+    "400": 551,
+    "500": 5,
+    "600": 234,
+    "700": 49
+   },
+   "h1": {
+    "size": "56px",
+    "lh": "56px",
+    "weight": "600",
+    "family": "Source Serif 4 Variable"
+   },
+   "h2": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "600",
+    "family": "Source Serif 4 Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "600",
+    "family": "Source Serif 4 Variable"
+   },
+   "body": {
+    "size": "20px",
+    "lh": "28px"
+   },
+   "pairsTotal": 39,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(255, 255, 255) on rgb(11, 107, 92) 16px",
+     "ratio": 6.42,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 2,
+     "sample": "WhatsApp"
+    },
+    {
+     "pair": "rgb(15, 23, 42) on rgb(201, 168, 76) 14px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 3,
+     "sample": "DR"
+    },
+    {
+     "pair": "rgb(15, 23, 42) on rgb(201, 168, 76) 16px",
+     "ratio": 7.81,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 3,
+     "sample": "Book a consultation "
+    },
+    {
+     "pair": "rgb(212, 184, 106) on rgb(26, 36, 56) 18px",
+     "ratio": 8.03,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 3,
+     "sample": "01"
+    },
+    {
+     "pair": "rgb(212, 184, 106) on rgb(26, 36, 56) 14px",
+     "ratio": 8.03,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 7,
+     "sample": "Life insurance calculator"
+    },
+    {
+     "pair": "rgb(212, 184, 106) on rgb(26, 36, 56) 16px",
+     "ratio": 8.03,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 4,
+     "sample": "See details "
+    },
+    {
+     "pair": "rgb(183, 194, 211) on rgb(26, 36, 56) 14px",
+     "ratio": 8.62,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 6,
+     "sample": "FL license  DEMO-000000 · NPN 0000000"
+    },
+    {
+     "pair": "rgb(183, 194, 211) on rgb(26, 36, 56) 16px",
+     "ratio": 8.62,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 14,
+     "sample": "A short list of what to bring."
+    }
+   ]
+  },
+  "demo-essential-desktop": {
+   "words": 1032,
+   "families": {
+    "Source Sans 3 Variable": 941,
+    "Fraunces Variable": 91
+   },
+   "sizes": {
+    "12": 5,
+    "14": 205,
+    "16": 566,
+    "18": 177,
+    "20": 42,
+    "36": 25,
+    "60": 7,
+    "15.2": 5
+   },
+   "weights": {
+    "400": 753,
+    "500": 5,
+    "600": 248,
+    "700": 26
+   },
+   "h1": {
+    "size": "60px",
+    "lh": "60px",
+    "weight": "600",
+    "family": "Fraunces Variable"
+   },
+   "h2": {
+    "size": "36px",
+    "lh": "40px",
+    "weight": "600",
+    "family": "Fraunces Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "600",
+    "family": "Fraunces Variable"
+   },
+   "body": {
+    "size": "20px",
+    "lh": "28px"
+   },
+   "pairsTotal": 38,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(255, 255, 255) on rgb(11, 107, 92) 16px",
+     "ratio": 6.42,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 2,
+     "sample": "WhatsApp"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(251, 251, 249) 12px",
+     "ratio": 7.14,
+     "need": 4.5,
+     "fs": 12,
+     "onImage": false,
+     "count": 1,
+     "sample": "Licensed insurance agent in Florida"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(251, 251, 249) 14px",
+     "ratio": 7.14,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 6,
+     "sample": "How term, permanent and final expense di"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(251, 251, 249) 16px",
+     "ratio": 7.14,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 17,
+     "sample": "Covers a set number of years, such as 10"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(251, 251, 249) 18px",
+     "ratio": 7.14,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 3,
+     "sample": "During Open Enrollment, or after a quali"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(255, 255, 255) 18px",
+     "ratio": 7.4,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "We start with what you want to protect: "
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(255, 255, 255) 16px",
+     "ratio": 7.4,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 4,
+     "sample": "The carrier sets the final price and app"
+    },
+    {
+     "pair": "rgb(74, 85, 115) on rgb(255, 255, 255) 14px",
+     "ratio": 7.4,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 4,
+     "sample": "Demo: this calendar is not connected. No"
+    }
+   ]
+  },
+  "demo-card-phone": {
+   "words": 541,
+   "families": {
+    "Public Sans Variable": 504,
+    "Manrope Variable": 37
+   },
+   "sizes": {
+    "12": 8,
+    "14": 174,
+    "16": 258,
+    "18": 67,
+    "20": 15,
+    "30": 15,
+    "15.2": 4
+   },
+   "weights": {
+    "400": 382,
+    "500": 4,
+    "600": 73,
+    "700": 46,
+    "800": 36
+   },
+   "h1": {
+    "size": "30px",
+    "lh": "37.5px",
+    "weight": "800",
+    "family": "Manrope Variable"
+   },
+   "h2": {
+    "size": "16px",
+    "lh": "24px",
+    "weight": "800",
+    "family": "Manrope Variable"
+   },
+   "h3": {
+    "size": "20px",
+    "lh": "28px",
+    "weight": "800",
+    "family": "Manrope Variable"
+   },
+   "body": {
+    "size": "16px",
+    "lh": "24px"
+   },
+   "pairsTotal": 29,
+   "failing": [],
+   "lowest": [
+    {
+     "pair": "rgb(70, 88, 105) on rgb(238, 244, 247) 18px",
+     "ratio": 6.61,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Keep my number on your phone, or share t"
+    },
+    {
+     "pair": "rgb(70, 88, 105) on rgb(238, 244, 247) 16px",
+     "ratio": 6.61,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 3,
+     "sample": "( required )"
+    },
+    {
+     "pair": "rgb(70, 88, 105) on rgb(238, 244, 247) 14px",
+     "ratio": 6.61,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 3,
+     "sample": "Please don't include your Social Securit"
+    },
+    {
+     "pair": "rgb(70, 88, 105) on rgb(255, 255, 255) 14px",
+     "ratio": 7.34,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 5,
+     "sample": "Digital business card"
+    },
+    {
+     "pair": "rgb(70, 88, 105) on rgb(255, 255, 255) 16px",
+     "ratio": 7.34,
+     "need": 4.5,
+     "fs": 16,
+     "onImage": false,
+     "count": 8,
+     "sample": "Independent insurance agent · Central Fl"
+    },
+    {
+     "pair": "rgb(70, 88, 105) on rgb(255, 255, 255) 18px",
+     "ratio": 7.34,
+     "need": 4.5,
+     "fs": 18,
+     "onImage": false,
+     "count": 1,
+     "sample": "Leave your details and I'll contact you "
+    },
+    {
+     "pair": "rgb(255, 255, 255) on rgb(11, 92, 122) 14px",
+     "ratio": 7.43,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 1,
+     "sample": "DR"
+    },
+    {
+     "pair": "rgb(11, 92, 122) on rgb(255, 255, 255) 14px",
+     "ratio": 7.43,
+     "need": 4.5,
+     "fs": 14,
+     "onImage": false,
+     "count": 2,
+     "sample": "Verify license on DFS"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "card": {
+  "palettes": [
+   {
+    "h1Color": "rgb(16, 35, 58)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   },
+   {
+    "h1Color": "rgb(28, 43, 30)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   },
+   {
+    "h1Color": "rgb(42, 30, 27)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   },
+   {
+    "h1Color": "rgb(31, 36, 48)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   },
+   {
+    "h1Color": "rgb(234, 244, 245)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   },
+   {
+    "h1Color": "rgb(43, 34, 19)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgba(0, 0, 0, 0)",
+    "btnText": "Save contact"
+   }
+  ],
+  "fonts": [
+   {
+    "h1": "\"Manrope Variable\", system-ui, sans-serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Fraunces Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Source Serif 4 Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   }
+  ],
+  "heroes": [
+   {
+    "imgs": 0,
+    "h": 3814
+   },
+   {
+    "imgs": 0,
+    "h": 3926
+   },
+   {
+    "imgs": 0,
+    "h": 3814
+   }
+  ]
+ },
+ "essential": {
+  "palettes": [
+   {
+    "h1Color": "rgb(255, 255, 255)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(29, 78, 137)",
+    "btnText": "Get a quote"
+   },
+   {
+    "h1Color": "rgb(255, 255, 255)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(31, 111, 92)",
+    "btnText": "Get a quote"
+   },
+   {
+    "h1Color": "rgb(46, 31, 26)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(156, 61, 37)",
+    "btnText": "Get a quote"
+   },
+   {
+    "h1Color": "rgb(255, 255, 255)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(61, 61, 158)",
+    "btnText": "Get a quote"
+   },
+   {
+    "h1Color": "rgb(243, 248, 245)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(167, 215, 160)",
+    "btnText": "Get a quote"
+   },
+   {
+    "h1Color": "rgb(14, 42, 54)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(0, 106, 128)",
+    "btnText": "Get a quote"
+   }
+  ],
+  "fonts": [
+   {
+    "h1": "\"Fraunces Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Manrope Variable\", system-ui, sans-serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Source Serif 4 Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   }
+  ],
+  "heroes": [
+   {
+    "imgs": 0,
+    "h": 5905
+   },
+   {
+    "imgs": 0,
+    "h": 6081
+   },
+   {
+    "imgs": 0,
+    "h": 5905
+   }
+  ]
+ },
+ "professional": {
+  "palettes": [
+   {
+    "h1Color": "rgb(248, 250, 252)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(201, 168, 76)",
+    "btnText": "Book a consultation"
+   },
+   {
+    "h1Color": "rgb(243, 246, 242)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(194, 160, 96)",
+    "btnText": "Book a consultation"
+   },
+   {
+    "h1Color": "rgb(245, 244, 240)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(216, 192, 142)",
+    "btnText": "Book a consultation"
+   },
+   {
+    "h1Color": "rgb(248, 241, 241)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(209, 169, 84)",
+    "btnText": "Book a consultation"
+   },
+   {
+    "h1Color": "rgb(244, 246, 250)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(217, 149, 106)",
+    "btnText": "Book a consultation"
+   },
+   {
+    "h1Color": "rgb(251, 248, 241)",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "btnBg": "rgb(19, 33, 60)",
+    "btnText": "Book a consultation"
+   }
+  ],
+  "fonts": [
+   {
+    "h1": "\"Source Serif 4 Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Fraunces Variable\", Georgia, serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   },
+   {
+    "h1": "\"Manrope Variable\", system-ui, sans-serif",
+    "body": "\"Public Sans Variable\", system-ui, sans-serif"
+   }
+  ],
+  "heroes": [
+   {
+    "imgs": 0,
+    "h": 6016
+   },
+   {
+    "imgs": 0,
+    "h": 6094
+   },
+   {
+    "imgs": 0,
+    "h": 5982
+   }
+  ]
+ }
+}

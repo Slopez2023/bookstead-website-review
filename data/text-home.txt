@@ -1,0 +1,284 @@
+Pause background video
+Your web page and
+your insurance office,
+connected.
+
+In English and Spanish. Organize your book of business, keep the record of the permissions you are asked for, and keep 100% of your commissions.
+
+I want to be among the first
+See the plans
+Daniel Rivera's office · demo
+Inbox
+3
+Pipeline
+Clients
+Documents
+Consent log
+Carmen R. · ES
+call ✓
+Life
+Rosa G. · ES
+call ✓ WhatsApp ✓
+ACA
+Mike D. · EN
+text ✓
+Life
+New
+3
+Contacted
+3
+Quote
+1
+Applied
+1
+
+EVENT LOG
+
+09:14 new contact · Life · consent: call ✓
+09:14 routed → Daniel Rivera's office · isolated
+09:14 consent logged · call ✓ text ✗ whatsapp ✗
+What every plan includes: your office
+
+The same office in every plan, in English and Spanish. The pictures are the demo office, with fictional data.
+
+01
+
+My day
+
+Your list for today: who to call or write, with each person's consent and do-not-contact status next to the name.
+
+02
+Clients
+
+One history per person, with their contacts, cases and policies. Duplicates are merged without losing anything.
+
+03
+
+Sales
+
+Where each case stands, in each line of your plan, with clear exits: not eligible, declined or withdrawn.
+
+04
+Policies
+
+A record of each policy, with its status and its renewal date.
+
+05
+Commissions
+
+A record of what each carrier paid, matched against your statements. Bookstead never touches the money.
+
+06
+Messages and permissions
+
+Messages are prepared for you and you send them yourself, from your own phone or email. Each person's permission is recorded by channel, and hours from 8 to 8 and a third contact in 24 hours ask for a reason.
+
+07
+My qualifications
+
+A record of your license, your appointments by carrier, your certifications and your E&O policy, with alerts for you before each one expires. You enter the data.
+
+08
+
+Numbers and security
+
+Indicators with their formula. Your office is apart from every other agent's. Export everything whenever you want, and if you cancel you have 90 days to do it.
+
+Your page and your office, connected
+Each form on your page arrives directly in your office.
+Bookstead doesn't sell leads.
+The permission is recorded for each channel (call, text, WhatsApp, email), with the date and the exact text accepted.
+How a contact travels
+
+From your page to your follow-up, without passing through anyone else.
+
+1
+1.
+Your page's form
+
+A client asks about one of your lines, in English or Spanish.
+
+POST /contact · lang=es
+
+2
+2.
+Consent per channel
+
+Call, text and WhatsApp are separate boxes. Each yes is logged with its time.
+
+consent: call ✓ text ✗ whatsapp ✓
+
+3
+3.
+Your isolated office
+
+The contact lands only in your inbox. Every request is checked against your office.
+
+office: dr-0001 · owner only
+
+4
+4.
+Your follow-up
+
+It enters your pipeline for that line, with reminders for you on the dates that matter. You contact the person yourself.
+
+pipeline: aca → contacted
+
+contact.json · demo
+{
+
+"line": "aca",
+"lang": "es",
+"consent": { "call": true, "text": false, "whatsapp": true, "at": "09:14" },
+"office": "dr-0001",
+"visible_to": "owner",
+"stage": "contacted",
+"reminder": "OE · Nov 1"
+}
+What you pay for separately today, already in your office
+
+Type what you pay each month today for each of these. Leave blank what you don't pay for.
+
+Your page ($ per month)
+
+Your page in English and Spanish, hosted for you.
+
+Form with permissions ($ per month)
+
+The form on your page records consent for each channel; an opt-out or do-not-contact always blocks contact.
+
+CRM: contacts and follow-up ($ per month)
+
+One inbox, one history per person, a pipeline for each line in your plan and a list for today.
+
+Appointment requests that land in your office ($ per month)
+
+Appointment requests from your page arrive in your office.
+
+Record and status of your policies ($ per month)
+
+A record of each policy, with its status and renewal date, kept in your office.
+
+Compare with this plan
+Starter
+Essential
+
+Choose a plan and fill in at least one amount to see the result.
+
+You type every number; nothing is sent or saved. The total includes the one-time setup fee. Your office does not replace a dialer, mass texting or e-mail, your quoting or e-application tools, your E&O insurance or your leads. This is an example, not a promise of savings or income.
+
+What you pay your agency: use the commission calculator
+
+Choose how much your page works for you
+Plans: what is included and what each one costs, each price apart
+What you get
+	Starter	Essential
+Recommended
+
+Full office, in English and Spanish	
+Included	
+Included
+Connection to your page and record of permissions	
+Included	
+Included
+Bilingual website with mobile version and legal pages	
+Included	
+Included
+License with a link to the Florida DFS search	
+Included	
+Included
+No trackers or third-party ads	
+Included	
+Included
+LINES	Life
+Health (ACA): from Essential
+	Life and Health (ACA)
+REACH OF YOUR PAGE	A short page: photo, name, lines, call and WhatsApp, QR code and save-contact file	Everything in Starter, plus a section per line, types of coverage, FAQ, key dates, hours and area
+ANNUAL CONTENT UPDATE	Not included	We update your content once a year: key dates, coverage descriptions and FAQs.
+WEB ADDRESS	yourname.mybookstead.com	yourname.mybookstead.com
+ONE-TIME SETUP	Prices aren't published yet.
+
+Each line needs your license for it. ACA also needs your Marketplace registration for the year.
+
+Already have your page? Connect
+
+For the agent who already has a website: a contact page that records each person's permission and sends every contact to your office, plus a button for your own page.
+
+Lines: Life
+
+Health (ACA): not included in Connect
+
+I want to be among the first
+
+Prices aren't published yet.
+
+Everything you get with Connect
+Professional, coming later
+
+Your clients quote and apply for Life and ACA on their own, and you get the case in your office to review. It isn't available yet: it has no date or price, and it can't be bought or reserved.
+
+Life and Health (ACA), plus Life and ACA self-service
+
+See the demo of the Professional plan
+Extras
+Your own domain
+
+Your page on your own .com. You register it in your name; we connect it.
+
+For Starter and Essential
+
+What Bookstead doesn't do, and how it still helps
+It doesn't sell leads
+
+You get a guide for choosing vendors and a list built from public information. Bookstead isn't affiliated with them, isn't paid by them and doesn't vouch for them. You choose, buy, import the leads into your office and see which source brings you policies. You can also record leads from your own trusted vendor.
+
+It is not a dialer
+
+COMING SOON
+:
+you'll connect your own calling account, with your number, and place each call yourself, one at a time, with a click from your office. The account will be yours: you pay for it and Bookstead doesn't control it.
+
+It doesn't send mass texts or emails
+
+COMING SOON
+:
+a library of general templates for each situation, with blanks you fill in. You'll complete them, make them your own and send them from your email, one at a time, only to people who gave you permission.
+
+It is not a quoting tool or a carrier e-application
+
+You connect your own quoting and application links from your carriers, and track each case in your office until the carrier decides (for ACA, the Marketplace).
+
+It doesn't include E&O insurance
+
+Your "My qualifications" dashboard reminds you when your E&O, license and certifications expire.
+
+It takes no percentage of your commissions and charges nothing per policy
+
+Flat fee. You track your commissions in your private Money view, and what you're paid stays yours.
+
+I want to be among the first
+Do the math with your own numbers
+
+A life insurance example (ACA pays differently). You type every number; nothing is sent or saved.
+
+Annual premium of a policy ($)
+Your commission level with your agency (% of premium)
+Your commission level with your own contracts (% of premium)
+
+Depends on your contracts with carriers or your FMO. It can be higher or lower than your agency's.
+
+Policies sold per month
+What you pay per month for your office ($)
+
+The monthly price of your plan.
+
+Fill in the five fields to see the result.
+
+You type every number. Your level with your own contracts depends on your contracts and can be lower than an agency's. This counts first-year commission only; renewals, advances and chargebacks vary, and the one-time setup fee is not included. An agency may give you leads, training, support and E&O that are not counted here. This is an example, not a promise of income or sales.
+
+Launch planned for January 2027
+
+Leave your email and we'll tell you first when we open.
+
+I want to be among the first
+Or do the math with your own numbers
